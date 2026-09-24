@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple HIG Design"
+  short_description: "Design and audit Apple UI with verifiable findings"
+  default_prompt: "Use $apple-hig-design to design or review an interface against Apple HIG, accounting for the platform, accessibility, and verified sources."
