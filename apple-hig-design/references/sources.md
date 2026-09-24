@@ -12,6 +12,8 @@ Use the bundled knowledge first. It is a dated, verified starting point, not a p
 
 **Refresh selectively.** Read [api-availability.md](api-availability.md) before searching symbols. Fetch when the symbol/overload/platform is missing, sources conflict, a newer SDK is involved, or the user requests current information. Check [What’s New in Design](https://developer.apple.com/design/whats-new/) for changed topics; do not download the whole corpus for one screen.
 
+**Find uncovered topics.** Search [hig-topics.md](hig-topics.md) by task, topic, or section. It lists every leaf in the dated sidebar snapshot and distinguishes local summaries from source-only routes. Read only the matching article and its platform exceptions. Index membership, source retrieval, and implemented guidance are separate evidence; the catalog is not a complete offline HIG manual.
+
 **Reuse cache first.** Before invoking the fetcher, look in the current workspace/session scratchpad for an existing `.meta.json` and its Markdown. Match the canonical URL and SHA-256, then check the retrieval date against the task's freshness needs. Reuse a suitable verified pair; fetch if missing, mismatched, or stale for the question. Do not relabel cached evidence as freshly retrieved. The fetcher itself always makes a network request.
 
 **Offline.** State the snapshot date and use its covered APIs with availability gates. Continue stable design work. Do not invent a newer capability or lower the target arbitrarily because the network is unavailable.

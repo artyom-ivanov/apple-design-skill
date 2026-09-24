@@ -1,0 +1,2951 @@
+{
+  "snapshot_date": "2026-09-24",
+  "scope": "All unique leaf topics in the Apple HIG sidebar, excluding root and collection/group nodes; not all linked APIs/videos or every claim inside each article.",
+  "navigation": {
+    "url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+    "retrieved_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+    "retrieved_at": "2026-09-24T09:36:11.175423+00:00",
+    "sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+    "content_type": null,
+    "bytes": 46539,
+    "file": "sidebar-index.json"
+  },
+  "cross_check": {
+    "unique_leaf_topics": 158,
+    "leaf_occurrences": 158,
+    "collection_groups": 14,
+    "top_level_counts": {
+      "Getting started": 9,
+      "Foundations": 18,
+      "Patterns": 25,
+      "Components": 64,
+      "Inputs": 13,
+      "Technologies": 29
+    },
+    "section_counts": {
+      "Getting started": 9,
+      "Foundations": 18,
+      "Patterns": 25,
+      "Components / Content": 4,
+      "Components / Layout and organization": 10,
+      "Components / Menus and actions": 12,
+      "Components / Navigation and search": 5,
+      "Components / Presentation": 8,
+      "Components / Selection and input": 11,
+      "Components / Status": 4,
+      "Components / System experiences": 10,
+      "Inputs": 13,
+      "Technologies": 29
+    },
+    "inaccessible_navigation_branches": [],
+    "method": "Current authoritative sidebar index, cross-checked against recursively fetched Apple DocC topicSections collection tree; identical leaf set.",
+    "sidebar_index_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+    "sidebar_retrieved_at": "2026-09-24T09:36:11.175423+00:00",
+    "leaf_set_crosscheck": "exact match: sidebar index and collection graph",
+    "scope": "All English HIG sidebar leaf pages. Excludes root, 14 grouping pages, references, related APIs/videos, intra-page headings, other Apple design pages."
+  },
+  "baseline_commit": "bc936f6",
+  "before_counts": {
+    "absent": 78,
+    "partial_summary": 78,
+    "link_only": 2
+  },
+  "after_counts": {
+    "partial_summary": 83,
+    "source_on_demand": 75
+  },
+  "definitions": {
+    "partial_summary": "At least one topic-specific design choice, behavioral requirement, or concrete verification instruction. May be very brief; never means full HIG-page coverage. Manually inspected source context.",
+    "link_only": "Canonical source route exists, but no actionable topic-specific summary.",
+    "absent": "No actionable topic-specific summary and no canonical runtime/source-registry link. Mere term mentions, neighboring topics, generic accessibility advice, and eval outputs do not count.",
+    "source_on_demand": "Official topic route exists in the catalog; no actionable local summary is claimed."
+  },
+  "method": "Subagent manually classified baseline local guidance. Root added six topic sections (five formerly absent), carried forward unaffected classifications, and mapped all sidebar topics. Partial means one useful decision/check, not complete article coverage. No full-corpus behavioral evaluation.",
+  "topics": [
+    {
+      "title": "Design principles",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/design-principles",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "design-principles",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "design-and-code.md#apply-the-design-principles"
+    },
+    {
+      "title": "Designing for iOS",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-ios",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-ios",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 9,
+          "text": "Source: [Designing for iOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ios)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Designing for iPadOS",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-ipados",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 15,
+          "text": "Sources: [Designing for iPadOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados), [Multitasking](https://developer.apple.com/design/human-interface-guidelines/multitasking), [Windows](https://developer.apple.com/design/human-interface-guidelines/windows)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Designing for macOS",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-macos",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-macos",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 21,
+          "text": "Source: [Designing for macOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-macos)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Designing for tvOS",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-tvos",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 33,
+          "text": "Sources: [Designing for tvOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos), [Focus and selection](https://developer.apple.com/design/human-interface-guidelines/focus-and-selection), [Remotes](https://developer.apple.com/design/human-interface-guidelines/remotes)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Designing for visionOS",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-visionos",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 39,
+          "text": "Sources: [Designing for visionOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos), [Spatial layout](https://developer.apple.com/design/human-interface-guidelines/spatial-layout), [Eyes](https://developer.apple.com/design/human-interface-guidelines/eyes), [Ornaments](https://developer.apple.com/design/human-interface-guidelines/ornaments)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Designing for watchOS",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-watchos",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-watchos",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 27,
+          "text": "Sources: [Designing for watchOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-watchos), [Digital Crown](https://developer.apple.com/design/human-interface-guidelines/digital-crown), [Complications](https://developer.apple.com/design/human-interface-guidelines/complications)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Designing for games",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-games",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-games",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 15,
+          "text": "| Games | Consider input, focus, legibility, pausing, platform conventions, and accessibility; do not impose a productivity-app structure | [Designing for games](https://developer.apple.com/design/human-interface-guidelines/designing-for-games) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Designing for iPhone Duo",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo",
+      "section": "Getting started",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "designing-for-iphone-duo",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "iphone-duo.md"
+    },
+    {
+      "title": "Accessibility",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/accessibility",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "accessibility",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 9,
+          "text": "[Accessibility](https://developer.apple.com/design/human-interface-guidelines/accessibility) distinguishes control sizes (pt):"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "App icons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-icons",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "app-icons",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 29,
+          "text": "Choose a recognizable concept that remains legible at small sizes; check silhouette, background, and supported appearances. Use current target-platform templates rather than a universal baked-in mask/shadow. Verify layers and export in [App icons](https://developer.apple.com/design/human-interface-guidelines/app-icons), [Icon Composer](https://developer.apple.com/icon-composer/), and [Apple Design Resources](https://developer.apple.com/design/resources/)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Branding",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/branding",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "branding",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/design-and-code.md",
+          "line": 7,
+          "text": "Choose a short **visual direction** from the product's content and use: calm reading, fast dense triage, expressive browsing, precise editing. Specify hierarchy, density, typography, imagery, and one purposeful accent. Use realistic labels/data. Avoid defaulting every app to identical rounded cards, hero gradients, decorative metrics, and empty dashboard scaffolding. Branding belongs in content, accent, and typography without obscuring native navigation."
+        }
+      ],
+      "before_note": "Visual direction ties brand to content/accent/typography without obscuring native navigation; no canonical Branding link.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "design-and-code.md"
+    },
+    {
+      "title": "Color",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "color",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 57,
+          "text": "Use roles and appearance variants instead of freezing system HEX values. Brand colors remain valid when tested. [Color](https://developer.apple.com/design/human-interface-guidelines/color), [Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode)."
+        },
+        {
+          "file": "references/liquid-glass.md",
+          "line": 28,
+          "text": "[Applying Liquid Glass](https://developer.apple.com/documentation/swiftui/applying-liquid-glass-to-custom-views) and [Adopting Liquid Glass](https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass) explain grouping and why glass-on-glass layering should be avoided. [Color](https://developer.apple.com/design/human-interface-guidelines/color) guides restrained, meaningful tint. Design rationale: [WWDC25 \u2014 Meet Liquid Glass](https://developer.apple.com/videos/play/wwdc2025/219/)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Dark Mode",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dark-mode",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "dark-mode",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 57,
+          "text": "Use roles and appearance variants instead of freezing system HEX values. Brand colors remain valid when tested. [Color](https://developer.apple.com/design/human-interface-guidelines/color), [Dark Mode](https://developer.apple.com/design/human-interface-guidelines/dark-mode)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Icons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/icons",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "icons",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 89,
+          "text": "- Prefer familiar SF Symbols for standard actions; custom brand/content artwork is valid. Check symbol availability, rendering mode, scale, and meaning. Decorative images and informative images need different semantics. [SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols), [Images](https://developer.apple.com/design/human-interface-guidelines/images)."
+        }
+      ],
+      "before_note": "Distinguishes standard SF Symbols from custom artwork and names scale/meaning/semantics checks; broad summary, no canonical Icons link.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Images",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/images",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "images",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 89,
+          "text": "- Prefer familiar SF Symbols for standard actions; custom brand/content artwork is valid. Check symbol availability, rendering mode, scale, and meaning. Decorative images and informative images need different semantics. [SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols), [Images](https://developer.apple.com/design/human-interface-guidelines/images)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Immersive experiences",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/immersive-experiences",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "immersive-experiences",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 37,
+          "text": "Start with a window unless the task needs a spatial or immersive environment. Choose a volume or immersion for a concrete benefit while preserving comfort, control, and awareness of surroundings. Eye and hand input needs distinguishable shapes, spacing between centers, hover feedback, and system hit regions. Do not pack many small adjacent targets into a window simply because they fit. Controls in ornaments can separate actions from content. Do not mechanically transfer iOS Dark Mode behavior: visionOS materials adapt to the surroundings. Check comfort in physical space, depth, occlusion, and alternative input."
+        }
+      ],
+      "before_note": "Start in a window; use volume/immersion for concrete benefit and preserve comfort/control/awareness. Very brief; lacks immersion-specific flow/exit guidance and canonical link.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md#visionos"
+    },
+    {
+      "title": "Inclusion",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/inclusion",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "inclusion",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md#semantics-motion-and-localization"
+    },
+    {
+      "title": "Layout",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/layout",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "layout",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 7,
+          "text": "Use container width, safe areas, readable width, and keyboard avoidance rather than device constants. Let backgrounds extend under chrome while primary content and actions stay reachable. A project may use a 4/8 pt spacing scale; Apple does not mandate one universal grid or card radius. [Layout](https://developer.apple.com/design/human-interface-guidelines/layout)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Materials",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "materials",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/liquid-glass.md",
+          "line": 17,
+          "text": "[Materials](https://developer.apple.com/design/human-interface-guidelines/materials) permits transient glass in content controls such as slider/toggle interaction. For Clear over a **bright** background, Apple suggests considering a **35% dark dimming layer**; sufficiently dark content or AVKit's own dimming may need none. This is conditional legibility guidance, not a universal opacity token. User appearance preferences also change the result."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "liquid-glass.md"
+    },
+    {
+      "title": "Motion",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "motion",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 87,
+          "text": "- Motion should explain change; offer a calmer equivalent under Reduce Motion. State must also be understandable without sound/haptics. [Motion](https://developer.apple.com/design/human-interface-guidelines/motion), [Playing haptics](https://developer.apple.com/design/human-interface-guidelines/playing-haptics)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Privacy",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/privacy",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "privacy",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 16,
+          "text": "| Permission | Explain the specific benefit in the action's context | Denied/restricted state, returning to the flow, accessible alternative | [Privacy](https://developer.apple.com/design/human-interface-guidelines/privacy) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Right to left",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "right-to-left",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 88,
+          "text": "- Use leading/trailing layout, localized plurals/formats, and flexible widths. Mirror directional navigation where appropriate, not photos/logos automatically. [Right to left](https://developer.apple.com/design/human-interface-guidelines/right-to-left)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "SF Symbols",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sf-symbols",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "sf-symbols",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 89,
+          "text": "- Prefer familiar SF Symbols for standard actions; custom brand/content artwork is valid. Check symbol availability, rendering mode, scale, and meaning. Decorative images and informative images need different semantics. [SF Symbols](https://developer.apple.com/design/human-interface-guidelines/sf-symbols), [Images](https://developer.apple.com/design/human-interface-guidelines/images)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Spatial layout",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/spatial-layout",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "spatial-layout",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 39,
+          "text": "Sources: [Designing for visionOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos), [Spatial layout](https://developer.apple.com/design/human-interface-guidelines/spatial-layout), [Eyes](https://developer.apple.com/design/human-interface-guidelines/eyes), [Ornaments](https://developer.apple.com/design/human-interface-guidelines/ornaments)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Typography",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "typography",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 37,
+          "text": "[Typography](https://developer.apple.com/design/human-interface-guidelines/typography), **Large (default)** category; size/leading in pt. Use the style API, not these numbers as fixed fonts."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Writing",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/writing",
+      "section": "Foundations",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "writing",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 74,
+          "text": "English casing map (checked 2026-09-24): [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons), [Alerts](https://developer.apple.com/design/human-interface-guidelines/alerts), [Writing](https://developer.apple.com/design/human-interface-guidelines/writing)."
+        },
+        {
+          "file": "references/patterns.md",
+          "line": 10,
+          "text": "| Empty state | Explain the cause and an available next step | Distinguish first use from no results, denied permissions, and server failure | [Writing](https://developer.apple.com/design/human-interface-guidelines/writing) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Charting data",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/charting-data",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "charting-data",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Collaboration and sharing",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/collaboration-and-sharing",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "collaboration-and-sharing",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 19,
+          "text": "| Collaboration | Show who has access and what changed | Sharing scope, revocation, conflicts, offline behavior, private content | [Collaboration and sharing](https://developer.apple.com/design/human-interface-guidelines/collaboration-and-sharing) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Drag and drop",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/drag-and-drop",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "drag-and-drop",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 18,
+          "text": "| Gesture or drag/drop | Offer a familiar shortcut with an accessible alternative | Discoverability, system-edge conflicts, keyboard/assistive path | [Gestures](https://developer.apple.com/design/human-interface-guidelines/gestures), [Drag and drop](https://developer.apple.com/design/human-interface-guidelines/drag-and-drop) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Entering data",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/entering-data",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "entering-data",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 14,
+          "text": "| Data entry | Reduce repeated input and help correct errors | Autofill, focus, keyboard, required/optional fields, submission, input preservation | [Entering data](https://developer.apple.com/design/human-interface-guidelines/entering-data) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Feedback",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/feedback",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "feedback",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 12,
+          "text": "| Save/change | Provide noticeable, proportionate feedback | Repeated taps, pending/success/failure, no unnecessary alert | [Feedback](https://developer.apple.com/design/human-interface-guidelines/feedback) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "File management",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/file-management",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "file-management",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Going full screen",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/going-full-screen",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "going-full-screen",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Launching",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/launching",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "launching",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 8,
+          "text": "| Launch and restoration | Quickly restore useful context; align the launch screen with the initial UI | Cold/warm launch, deep links, state restoration | [Launching](https://developer.apple.com/design/human-interface-guidelines/launching) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Live-viewing apps",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-viewing-apps",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "live-viewing-apps",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Loading",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/loading",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "loading",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 9,
+          "text": "| Loading | Explain what is happening and preserve useful content | Unknown duration, retry/cancel, stale data, error/offline; do not substitute an endless spinner for an empty state | [Loading](https://developer.apple.com/design/human-interface-guidelines/loading) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Managing accounts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/managing-accounts",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "managing-accounts",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 15,
+          "text": "| Account | Request sign-in where the feature needs it | Guest path, account recovery, sign-in cancellation, account management | [Managing accounts](https://developer.apple.com/design/human-interface-guidelines/managing-accounts) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Managing notifications",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/managing-notifications",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "managing-notifications",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Modality",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/modality",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "modality",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 11,
+          "text": "| Focused task | Use modality when needed to retain context and complete a task | Cancel/back/dismiss, nested modals, input preservation | [Modality](https://developer.apple.com/design/human-interface-guidelines/modality) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Multitasking",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/multitasking",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "multitasking",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 15,
+          "text": "Sources: [Designing for iPadOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados), [Multitasking](https://developer.apple.com/design/human-interface-guidelines/multitasking), [Windows](https://developer.apple.com/design/human-interface-guidelines/windows)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Offering help",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/offering-help",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "offering-help",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Onboarding",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/onboarding",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "onboarding",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 7,
+          "text": "| First use | Help people reach value; explain complex features in context | Skip/return, progress restoration; required steps have a reason | [Onboarding](https://developer.apple.com/design/human-interface-guidelines/onboarding) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Playing audio",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "playing-audio",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Playing haptics",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-haptics",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "playing-haptics",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 87,
+          "text": "- Motion should explain change; offer a calmer equivalent under Reduce Motion. State must also be understandable without sound/haptics. [Motion](https://developer.apple.com/design/human-interface-guidelines/motion), [Playing haptics](https://developer.apple.com/design/human-interface-guidelines/playing-haptics)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Playing video",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-video",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "playing-video",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Printing",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/printing",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "printing",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Ratings and reviews",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/ratings-and-reviews",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "ratings-and-reviews",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Searching",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/searching",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "searching",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 13,
+          "text": "| Find content | Define scope, results, empty query/no results, cancellation, and query preservation. Choose global search or local filtering to suit the task | `.searchable`; `UISearchController`; `NSSearchField` | [Search fields](https://developer.apple.com/design/human-interface-guidelines/search-fields), [Searching](https://developer.apple.com/design/human-interface-guidelines/searching) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Settings",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/settings",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "settings",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 17,
+          "text": "| Settings | Separate frequent actions from lasting preferences | Finding a setting, applying it, default/reset, device/account scope | [Settings](https://developer.apple.com/design/human-interface-guidelines/settings) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Undo and redo",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/undo-and-redo",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "undo-and-redo",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 13,
+          "text": "| Delete and undo | Choose undo/confirmation based on reversibility and the cost of mistakes | Specific object name, recovery, cancellation, partial success | [Undo and redo](https://developer.apple.com/design/human-interface-guidelines/undo-and-redo) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Workouts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/workouts",
+      "section": "Patterns",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "workouts",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Charts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/charts",
+      "section": "Components / Content",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "charts",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 79,
+          "text": "- [Charts](https://developer.apple.com/design/human-interface-guidelines/charts): label axes/units, explain the important takeaway, and provide an accessible representation of values. Color must not be the sole way to distinguish series."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Image views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-views",
+      "section": "Components / Content",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "image-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Text views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-views",
+      "section": "Components / Content",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "text-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Web views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/web-views",
+      "section": "Components / Content",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "web-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Boxes",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/boxes",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "boxes",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Collections",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/collections",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "collections",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 77,
+          "text": "- [Collections](https://developer.apple.com/design/human-interface-guidelines/collections): grids suit content where visuals help selection; check reflow, labels, loading, and focus. A card is a composition, with no universal HIG radius."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Column views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/column-views",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "column-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Disclosure controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "disclosure-controls",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Labels",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/labels",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "labels",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Lists and tables",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/lists-and-tables",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "lists-and-tables",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 76,
+          "text": "- [Lists and tables](https://developer.apple.com/design/human-interface-guidelines/lists-and-tables): repeatable structure, clear primary/secondary labels, selection, and row actions. `List`/`Table`, `UITableView`/`UICollectionView`, and `NSTableView` suit different tasks. Avoid conflicting nested tap actions in a row."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Lockups",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/lockups",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "lockups",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Outline views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/outline-views",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "outline-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Split views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/split-views",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "split-views",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 11,
+          "text": "| Show sections and details together | Sidebar/split view; collapsing preserves selection and section access | `NavigationSplitView`; `UISplitViewController`; AppKit `NSSplitViewController` | [Sidebars](https://developer.apple.com/design/human-interface-guidelines/sidebars), [Split views](https://developer.apple.com/design/human-interface-guidelines/split-views) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Tab views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tab-views",
+      "section": "Components / Layout and organization",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "tab-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Activity views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-views",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "activity-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Buttons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/buttons",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "buttons",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 19,
+          "text": "[Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons) separately recommends a 44\u00d744 pt hit region, or 60\u00d760 in visionOS. Its Mini/Small/Regular/Large/Extra large **28/32/44/52/64 pt table is visionOS-specific**, not iOS button geometry. Prefer comfortable defaults; account for neighbors and input method before applying minimums. A stricter project policy remains project policy."
+        },
+        {
+          "file": "references/foundations.md",
+          "line": 74,
+          "text": "English casing map (checked 2026-09-24): [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons), [Alerts](https://developer.apple.com/design/human-interface-guidelines/alerts), [Writing](https://developer.apple.com/design/human-interface-guidelines/writing)."
+        },
+        {
+          "file": "references/components.md",
+          "line": 64,
+          "text": "| Perform an action | [Button](https://developer.apple.com/design/human-interface-guidelines/buttons): `Button`, `UIButton`, `NSButton` | Descriptive action, title-style English label, role, press/disabled/loading feedback; distinguish glyph from hit region |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Context menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "context-menus",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 56,
+          "text": "| Related commands | Menu / context menu / confirmation dialog | Primary action visibility, clear labels, grouping, access without a hidden gesture | [Menus](https://developer.apple.com/design/human-interface-guidelines/menus) |"
+        }
+      ],
+      "before_note": "Named with menu choices: preserve primary-action visibility, clear labels, grouping and access without hidden gesture. No dedicated canonical context-menu link.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Dock menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dock-menus",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "dock-menus",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Edit menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/edit-menus",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "edit-menus",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Home Screen quick actions",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/home-screen-quick-actions",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "home-screen-quick-actions",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "menus",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 56,
+          "text": "| Related commands | Menu / context menu / confirmation dialog | Primary action visibility, clear labels, grouping, access without a hidden gesture | [Menus](https://developer.apple.com/design/human-interface-guidelines/menus) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Ornaments",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/ornaments",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "ornaments",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 39,
+          "text": "Sources: [Designing for visionOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos), [Spatial layout](https://developer.apple.com/design/human-interface-guidelines/spatial-layout), [Eyes](https://developer.apple.com/design/human-interface-guidelines/eyes), [Ornaments](https://developer.apple.com/design/human-interface-guidelines/ornaments)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Pop-up buttons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "pop-up-buttons",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Pull-down buttons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "pull-down-buttons",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "The menu bar",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "the-menu-bar",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Toolbars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/toolbars",
+      "section": "Components / Menus and actions",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "toolbars",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 12,
+          "text": "| Act on the current context | Toolbar; group related actions and keep important ones accessible when space is limited | `.toolbar`; `UIToolbar` / navigation item; `NSToolbar` | [Toolbars](https://developer.apple.com/design/human-interface-guidelines/toolbars) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Path controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/path-controls",
+      "section": "Components / Navigation and search",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "path-controls",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Search fields",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/search-fields",
+      "section": "Components / Navigation and search",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "search-fields",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 13,
+          "text": "| Find content | Define scope, results, empty query/no results, cancellation, and query preservation. Choose global search or local filtering to suit the task | `.searchable`; `UISearchController`; `NSSearchField` | [Search fields](https://developer.apple.com/design/human-interface-guidelines/search-fields), [Searching](https://developer.apple.com/design/human-interface-guidelines/searching) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Sidebars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sidebars",
+      "section": "Components / Navigation and search",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "sidebars",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 11,
+          "text": "| Show sections and details together | Sidebar/split view; collapsing preserves selection and section access | `NavigationSplitView`; `UISplitViewController`; AppKit `NSSplitViewController` | [Sidebars](https://developer.apple.com/design/human-interface-guidelines/sidebars), [Split views](https://developer.apple.com/design/human-interface-guidelines/split-views) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Tab bars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tab-bars",
+      "section": "Components / Navigation and search",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "tab-bars",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 9,
+          "text": "| Move between peer sections | Tab bar; clear labels and selection state, context preserved when switching. A Create command need not be a separate destination | SwiftUI `TabView`; UIKit `UITabBarController` | [Tab bars](https://developer.apple.com/design/human-interface-guidelines/tab-bars) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Token fields",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/token-fields",
+      "section": "Components / Navigation and search",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "token-fields",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Action sheets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/action-sheets",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "action-sheets",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Alerts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "alerts",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 74,
+          "text": "English casing map (checked 2026-09-24): [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons), [Alerts](https://developer.apple.com/design/human-interface-guidelines/alerts), [Writing](https://developer.apple.com/design/human-interface-guidelines/writing)."
+        },
+        {
+          "file": "references/components.md",
+          "line": 55,
+          "text": "| Urgent decision requiring attention | Alert | Specific wording and outcomes, destructive role; do not turn an alert into a plan catalog or long form | [Alerts](https://developer.apple.com/design/human-interface-guidelines/alerts) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Page controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/page-controls",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "page-controls",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Panels",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/panels",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "panels",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Popovers",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/popovers",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "popovers",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 54,
+          "text": "| Information/action anchored to an object | Popover | Anchor, dismissal, compact presentation behavior | [Popovers](https://developer.apple.com/design/human-interface-guidelines/popovers) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Scroll views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/scroll-views",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "scroll-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Sheets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sheets",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "sheets",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 53,
+          "text": "| Focused temporary task | Sheet | Save/cancel, unsaved input, dismissal, keyboard, enough room for content | [Sheets](https://developer.apple.com/design/human-interface-guidelines/sheets) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Windows",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/windows",
+      "section": "Components / Presentation",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "windows",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 15,
+          "text": "Sources: [Designing for iPadOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-ipados), [Multitasking](https://developer.apple.com/design/human-interface-guidelines/multitasking), [Windows](https://developer.apple.com/design/human-interface-guidelines/windows)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Color wells",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color-wells",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "color-wells",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Combo boxes",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/combo-boxes",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "combo-boxes",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Digit entry views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/digit-entry-views",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "digit-entry-views",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Image wells",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-wells",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "image-wells",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Pickers",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pickers",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "pickers",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 66,
+          "text": "| Select one option | [Picker](https://developer.apple.com/design/human-interface-guidelines/pickers): `Picker`, platform picker | Current selection is visible; option length and count influence presentation |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Segmented controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/segmented-controls",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "segmented-controls",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 67,
+          "text": "| Switch related modes/filters | [Segmented control](https://developer.apple.com/design/human-interface-guidelines/segmented-controls) | Do not substitute for top-level navigation; localized labels fit |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Sliders",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sliders",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "sliders",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 68,
+          "text": "| Adjust an approximate value | [Slider](https://developer.apple.com/design/human-interface-guidelines/sliders) | Clear range/unit; accessible adjustment without dragging |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Steppers",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/steppers",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "steppers",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 69,
+          "text": "| Adjust a discrete quantity | [Stepper](https://developer.apple.com/design/human-interface-guidelines/steppers) | Visible value and limits, clear increment |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Text fields",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-fields",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "text-fields",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 70,
+          "text": "| Enter short text | [Text field](https://developer.apple.com/design/human-interface-guidelines/text-fields): `TextField`, `UITextField`, `NSTextField` | Label remains meaningful after input; keyboard/content type/autofill, validation, and focus |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Toggles",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/toggles",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "toggles",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 65,
+          "text": "| Toggle an independent setting | [Toggle](https://developer.apple.com/design/human-interface-guidelines/toggles): `Toggle`, `UISwitch` | Label describes state; the change applies as expected |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Virtual keyboards",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards",
+      "section": "Components / Selection and input",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "virtual-keyboards",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Activity rings",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-rings",
+      "section": "Components / Status",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "activity-rings",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Gauges",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gauges",
+      "section": "Components / Status",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "gauges",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Progress indicators",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators",
+      "section": "Components / Status",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "progress-indicators",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/components.md",
+          "line": 78,
+          "text": "- [Progress indicators](https://developer.apple.com/design/human-interface-guidelines/progress-indicators): use determinate progress only for known values. Preserve context and cancellation for long tasks; do not fabricate percentages. SwiftUI `ProgressView`, UIKit progress/activity views."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "components.md"
+    },
+    {
+      "title": "Rating indicators",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/rating-indicators",
+      "section": "Components / Status",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "rating-indicators",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "App Shortcuts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-shortcuts",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "app-shortcuts",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 11,
+          "text": "| Shortcut / Siri | Clear entity and action, predictable outcome, continuation in the app when needed | [App Shortcuts](https://developer.apple.com/design/human-interface-guidelines/app-shortcuts), [Siri](https://developer.apple.com/design/human-interface-guidelines/siri) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Complications",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/complications",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "complications",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 27,
+          "text": "Sources: [Designing for watchOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-watchos), [Digital Crown](https://developer.apple.com/design/human-interface-guidelines/digital-crown), [Complications](https://developer.apple.com/design/human-interface-guidelines/complications)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/controls",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "controls",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 9,
+          "text": "| Quick system action | A Control has a clear name, reflects state, and works in its system context | [Controls](https://developer.apple.com/design/human-interface-guidelines/controls) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Live Activities",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-activities",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "live-activities",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 8,
+          "text": "| Ongoing event | A Live Activity represents a time-bounded activity, shows current status, and ends correctly; check supported surfaces | [Live Activities](https://developer.apple.com/design/human-interface-guidelines/live-activities) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Notifications",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/notifications",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "notifications",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 10,
+          "text": "| Notification | Timely value, clear destination and actions; permission/quiet/denied states, no sensitive details on exposed surfaces | [Notifications](https://developer.apple.com/design/human-interface-guidelines/notifications) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Snippets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/snippets",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "snippets",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Status bars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/status-bars",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "status-bars",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Top Shelf",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/top-shelf",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "top-shelf",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Watch faces",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/watch-faces",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "watch-faces",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Widgets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/widgets",
+      "section": "Components / System experiences",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "widgets",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 7,
+          "text": "| Widget | One useful piece of information/action, legible at the available size; freshness, privacy, system appearances | [Widgets](https://developer.apple.com/design/human-interface-guidelines/widgets) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Action button",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/action-button",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "action-button",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Apple Pencil and Scribble",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-pencil-and-scribble",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "apple-pencil-and-scribble",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Camera Control",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/camera-control",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "camera-control",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Digital Crown",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/digital-crown",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "digital-crown",
+      "before_status": "link_only",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 27,
+          "text": "Sources: [Designing for watchOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-watchos), [Digital Crown](https://developer.apple.com/design/human-interface-guidelines/digital-crown), [Complications](https://developer.apple.com/design/human-interface-guidelines/complications)."
+        },
+        {
+          "file": "references/platforms.md",
+          "line": 25,
+          "text": "Prioritize the most useful information and a short action. Support quick glances, the Digital Crown, and interruption; reduce lengthy input or move it to a suitable context. Smart Stack widgets and complications should show current state rather than a miniature full interface. Check legibility on the smaller screen, large text, contrast, action accessibility, and applicable Always On behavior. Choose watch-specific typography and components."
+        }
+      ],
+      "before_note": "Names Digital Crown but provides no Crown-specific mapping, focus, or feedback guidance.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Eyes",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/eyes",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "eyes",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 39,
+          "text": "Sources: [Designing for visionOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-visionos), [Spatial layout](https://developer.apple.com/design/human-interface-guidelines/spatial-layout), [Eyes](https://developer.apple.com/design/human-interface-guidelines/eyes), [Ornaments](https://developer.apple.com/design/human-interface-guidelines/ornaments)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Focus and selection",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/focus-and-selection",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "focus-and-selection",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 33,
+          "text": "Sources: [Designing for tvOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos), [Focus and selection](https://developer.apple.com/design/human-interface-guidelines/focus-and-selection), [Remotes](https://developer.apple.com/design/human-interface-guidelines/remotes)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "Game controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-controls",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "game-controls",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Gestures",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gestures",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "gestures",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 18,
+          "text": "| Gesture or drag/drop | Offer a familiar shortcut with an accessible alternative | Discoverability, system-edge conflicts, keyboard/assistive path | [Gestures](https://developer.apple.com/design/human-interface-guidelines/gestures), [Drag and drop](https://developer.apple.com/design/human-interface-guidelines/drag-and-drop) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Gyroscope and accelerometer",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gyro-and-accelerometer",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "gyro-and-accelerometer",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Keyboards",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/keyboards",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "keyboards",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Nearby interactions",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/nearby-interactions",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "nearby-interactions",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Pointing devices",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pointing-devices",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "pointing-devices",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Remotes",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/remotes",
+      "section": "Inputs",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "remotes",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/platforms.md",
+          "line": 33,
+          "text": "Sources: [Designing for tvOS](https://developer.apple.com/design/human-interface-guidelines/designing-for-tvos), [Focus and selection](https://developer.apple.com/design/human-interface-guidelines/focus-and-selection), [Remotes](https://developer.apple.com/design/human-interface-guidelines/remotes)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "platforms.md"
+    },
+    {
+      "title": "AirPlay",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/airplay",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "airplay",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Always On",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/always-on",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "always-on",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "App Clips",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-clips",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "app-clips",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Apple In-App Purchase",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-in-app-purchase",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "apple-in-app-purchase",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/patterns.md",
+          "line": 34,
+          "text": "| Digital purchases | Check 3.1.1 and applicable storefront rules; represent purchase, cancellation, restore, pending, and failure |"
+        }
+      ],
+      "before_note": "Digital-purchase flow includes purchase/cancel/restore/pending/failure plus source-dependent storefront requirements. No HIG IAP link; store preflight is not full purchase UX guidance.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "partial_summary",
+      "after_local_reference": "patterns.md"
+    },
+    {
+      "title": "Apple Pay",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-pay",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "apple-pay",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 12,
+          "text": "| Payment | System payment flow, clear amount and purchase, cancel/failure/success; verify platform/service requirements | [Apple Pay](https://developer.apple.com/design/human-interface-guidelines/apple-pay) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Augmented reality",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/augmented-reality",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "augmented-reality",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "CareKit",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/carekit",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "carekit",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "CarPlay",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/carplay",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "carplay",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 14,
+          "text": "| CarPlay | Verify the supported category and system templates; minimize distraction and keep actions simple | [CarPlay](https://developer.apple.com/design/human-interface-guidelines/carplay) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Game Center",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-center",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "game-center",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Generative AI",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/generative-ai",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "generative-ai",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 23,
+          "text": "Do not automatically add \u201cby Apple Intelligence\u201d to third-party model output. The general [Generative AI](https://developer.apple.com/design/human-interface-guidelines/generative-ai) page does not establish that universal attribution. Check a specific Apple technology's branding in its documentation. Model, framework, and special animation are separate decisions; do not imply that the product is part of the system."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "HealthKit",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/healthkit",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "healthkit",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "HomeKit",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/homekit",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "homekit",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "iCloud",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/icloud",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "icloud",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "ID Verifier",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/id-verifier",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "id-verifier",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "iMessage apps and stickers",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/imessage-apps-and-stickers",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "imessage-apps-and-stickers",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Live Photos",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-photos",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "live-photos",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Mac Catalyst",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/mac-catalyst",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "mac-catalyst",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Machine learning",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/machine-learning",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "machine-learning",
+      "before_status": "link_only",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 25,
+          "text": "For nongenerative features, see [Machine learning](https://developer.apple.com/design/human-interface-guidelines/machine-learning). Avoid an unnecessary chat interface when a conventional action or inline suggestion solves the task more simply."
+        },
+        {
+          "file": "references/system-experiences.md",
+          "line": 25,
+          "text": "For nongenerative features, see [Machine learning](https://developer.apple.com/design/human-interface-guidelines/machine-learning). Avoid an unnecessary chat interface when a conventional action or inline suggestion solves the task more simply."
+        }
+      ],
+      "before_note": "Routes to the source; adjacent chat-vs-inline advice is not a summary of nongenerative ML behavior.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Maps",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/maps",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "maps",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "NFC",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/nfc",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "nfc",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Photo editing",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/photo-editing",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "photo-editing",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "ResearchKit",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/researchkit",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "researchkit",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "SharePlay",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/shareplay",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "shareplay",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "ShazamKit",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/shazamkit",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "shazamkit",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "Sign in with Apple",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "sign-in-with-apple",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 13,
+          "text": "| Sign-in | Familiar system control, appropriate placement in the account flow, denial/cancellation states | [Sign in with Apple](https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Siri",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/siri",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "siri",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/system-experiences.md",
+          "line": 11,
+          "text": "| Shortcut / Siri | Clear entity and action, predictable outcome, continuation in the app when needed | [App Shortcuts](https://developer.apple.com/design/human-interface-guidelines/app-shortcuts), [Siri](https://developer.apple.com/design/human-interface-guidelines/siri) |"
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "system-experiences.md"
+    },
+    {
+      "title": "Tap to Pay on iPhone",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tap-to-pay-on-iphone",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "tap-to-pay-on-iphone",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    },
+    {
+      "title": "VoiceOver",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/voiceover",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "voiceover",
+      "before_status": "partial_summary",
+      "before_evidence": [
+        {
+          "file": "references/foundations.md",
+          "line": 86,
+          "text": "- Check accessible name, role, value/state, grouping, focus order, and alternate activation. Native components may supply labels implicitly. [VoiceOver](https://developer.apple.com/design/human-interface-guidelines/voiceover)."
+        }
+      ],
+      "before_note": "Concise relevant local decision/check exists; not complete coverage of this HIG page.",
+      "canonical_link_in_runtime_md": true,
+      "canonical_link_in_source_registry": true,
+      "after_status": "partial_summary",
+      "after_local_reference": "foundations.md"
+    },
+    {
+      "title": "Wallet",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/wallet",
+      "section": "Technologies",
+      "role": "article",
+      "navigation_source": "sidebar-index.json",
+      "slug": "wallet",
+      "before_status": "absent",
+      "before_evidence": [],
+      "before_note": "No dedicated guidance or canonical link found in runtime references; related generic advice is not counted.",
+      "canonical_link_in_runtime_md": false,
+      "canonical_link_in_source_registry": false,
+      "after_status": "source_on_demand",
+      "after_local_reference": null
+    }
+  ]
+}

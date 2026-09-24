@@ -60,3 +60,20 @@ Separate verification: **18 utility tests passed**. Three SwiftUI reference exam
 ## External follow-up: 2026-09-24
 
 The user reports three additional runs in fresh contexts that corroborate the result. This is user-reported evidence, not a local rerun or a comparative benchmark; it does not change the 18-run counts in `results.json`. V2.0.1 addresses the reported omissions with visionOS alternatives, accurate platform scope, an English casing map, and cache-first retrieval guidance. The recorded V2.0.0 behavior results remain historical; these documentation changes have not been behaviorally rerun.
+
+## V2.1 coverage and Duo review: 2026-09-24
+
+Three reused subagent contexts audited navigation coverage, conceptual guidance, and Duo/API accuracy, then reviewed the integrated changes. This was a static source/content audit, not a new behavioral benchmark. The historical 18-run results above were not rerun.
+
+Apple's live sidebar and recursively enumerated DocC collections agreed on **158 unique leaf topics**: Getting started 9, Foundations 18, Patterns 25, Components 64, Inputs 13, Technologies 29. Root and 14 group nodes are excluded; no navigation branch was inaccessible. This does not include every external API/video linked from an article. [Snapshot, definitions, per-topic evidence, and counts](../tests/coverage/2026-09-24/coverage.json).
+
+| Local guidance | Baseline `bc936f6` | V2.1 |
+|---|---:|---:|
+| Partial topic-specific summary | 78 | 83 |
+| Link only | 2 | Combined below |
+| Absent | 78 | 0 unindexed topics |
+| Source-on-demand, no local summary | — | 75 |
+
+The five newly summarized topics are Design principles, Designing for iPhone Duo, Inclusion, File management, and Live-viewing apps. Immersive experiences gained depth within its existing partial summary. The complete [topic catalog](hig-topics.md) supplies routes, not a full offline HIG manual. Review caught and corrected a catalog-generation error that repeated all topics under every group; the final catalog has one row per leaf.
+
+Duo review corrected unconditional bottom-tab placement and scroll-edge assumptions, and verified eight API declarations from Apple documentation. The available Xcode is 27.0; compilation, Simulator/device poses, and runtime behavior for 27.1 were **not run**. This does not certify every claim in all 158 HIG pages. [Navigation review](../tests/coverage/2026-09-24/final-inventory-review.md), [conceptual review](../tests/coverage/2026-09-24/final-concept-review.md), [Duo review](../tests/coverage/2026-09-24/final-duo-review.md).

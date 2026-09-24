@@ -1,0 +1,34 @@
+{
+  "unique_leaf_topics": 158,
+  "leaf_occurrences": 158,
+  "collection_groups": 14,
+  "top_level_counts": {
+    "Getting started": 9,
+    "Foundations": 18,
+    "Patterns": 25,
+    "Components": 64,
+    "Inputs": 13,
+    "Technologies": 29
+  },
+  "section_counts": {
+    "Getting started": 9,
+    "Foundations": 18,
+    "Patterns": 25,
+    "Components / Content": 4,
+    "Components / Layout and organization": 10,
+    "Components / Menus and actions": 12,
+    "Components / Navigation and search": 5,
+    "Components / Presentation": 8,
+    "Components / Selection and input": 11,
+    "Components / Status": 4,
+    "Components / System experiences": 10,
+    "Inputs": 13,
+    "Technologies": 29
+  },
+  "inaccessible_navigation_branches": [],
+  "method": "Current authoritative sidebar index, cross-checked against recursively fetched Apple DocC topicSections collection tree; identical leaf set.",
+  "sidebar_index_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+  "sidebar_retrieved_at": "2026-09-24T09:36:11.175423+00:00",
+  "leaf_set_crosscheck": "exact match: sidebar index and collection graph",
+  "scope": "All English HIG sidebar leaf pages. Excludes root, 14 grouping pages, references, related APIs/videos, intra-page headings, other Apple design pages."
+}

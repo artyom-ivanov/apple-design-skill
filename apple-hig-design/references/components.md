@@ -22,7 +22,7 @@ Checked 2026-09-23; exact versions/overloads are in [api-availability.md](api-av
 |---|---|---|
 | Typed destinations | `Tab` inside `TabView` (iOS 18+) | Each tab owns a stable destination; use navigation inside the destination |
 | App-wide search | `Tab(role: .search)` + `.searchable(text:)` | Search is a destination when it spans the app; a local filter stays with its collection |
-| Adapt tabs to a sidebar | `.tabViewStyle(.sidebarAdaptable)` (iOS/iPadOS 18+) | iPad switches between top tabs and sidebar; iPhone retains bottom tabs. Preserve selection |
+| Adapt tabs to a sidebar | `.tabViewStyle(.sidebarAdaptable)` (iOS/iPadOS 18+) | Preserve selection; bar placement depends on platform and available space. For iPhone Duo, follow [its vertical bars and sidebar rules](iphone-duo.md) |
 | Persistent mini player / ongoing task | `.tabViewBottomAccessory { ... }` (26+) | Let the tab system place it; do not overlay a second hand-positioned bar |
 | Compact accessory content | `@Environment(\.tabViewBottomAccessoryPlacement)` (26+) | Read **inside the accessory**; respond to `.inline` vs `.expanded`; handle nil |
 | More content while scrolling | `.tabBarMinimizeBehavior(.onScrollDown)` (26+) | Keep important actions discoverable; `.never` is valid when persistence matters |
@@ -44,7 +44,7 @@ TabView {
 .tabBarMinimizeBehavior(.onScrollDown)
 ```
 
-Native bars already provide glass and scroll-edge treatment. Do not add `.glassEffect()` to the entire `TabView`. Use a bottom accessory only when the product has a real ongoing task. UIKit equivalents start with `UITabBarController`, `UITab`, and `UISearchTab`; check the specific modifier/placement before translating SwiftUI behavior.
+Native bars provide their platform's material and edge treatment; Duo vertical bars have no scroll-edge effect by default. Do not add `.glassEffect()` to the entire `TabView`. Use a bottom accessory only when the product has a real ongoing task. UIKit equivalents start with `UITabBarController`, `UITab`, and `UISearchTab`; check the specific modifier/placement before translating SwiftUI behavior.
 
 ## Presentation
 

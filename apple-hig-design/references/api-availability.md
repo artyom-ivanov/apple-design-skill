@@ -1,6 +1,6 @@
 # API availability: Apple platform implementation lookup
 
-62 official Apple symbol documents: 60 verified **2026-09-23**, two visionOS alternatives checked **2026-09-24** using source retrieval dates recorded below. SDK spot-check of the original set: **Xcode 27.0 (27A266a)**. iOS and iPadOS metadata matched for every row. Versions apply to the **listed overload**. “—” means support is not listed; do not infer it. Full signatures, other platforms, URLs, dates, and hashes: [api-availability.json](api-availability.json). Read only the matching entry when needed.
+70 official Apple symbol documents: 60 verified **2026-09-23**, two visionOS alternatives and eight [Duo APIs](iphone-duo.md#verified-api-starting-points) checked **2026-09-24**. SDK spot-check of the original set: **Xcode 27.0 (27A266a)**; Duo 27.1 APIs have documentation evidence only. Versions apply to the **listed overload**. “—” means support is not listed; do not infer it. Full signatures, platform-specific availability, URLs, dates, and hashes: [api-availability.json](api-availability.json). Read only the matching entry when needed.
 
 Existing project: retain its target. New iOS/iPadOS project with no target: propose **26**, the previous released major, as a skill default. [iOS 27 shipped September 14, 2026](https://developer.apple.com/news/releases/?id=09142026a). Refresh this dated assumption for a later release; use the previous shipped release, not blind arithmetic across Apple's version-number changes.
 
@@ -42,7 +42,7 @@ Gate newer APIs with `if #available` and a usable fallback. A modifier's availab
 | [`ToolbarContent.visibilityPriority(_:)`](https://developer.apple.com/documentation/swiftui/toolbarcontent/visibilitypriority(_:)) | 27.0 | 26.1 | Choose which toolbar items overflow first. |
 | [`ToolbarOverflowMenu.init(content:)`](https://developer.apple.com/documentation/swiftui/toolbaroverflowmenu/init(content:)) | 27.0 | — | Commands that always belong in the overflow menu. |
 | [`View.toolbarOverflowMenu(content:)`](https://developer.apple.com/documentation/swiftui/view/toolbaroverflowmenu(content:)) | 27.0 | — | Provide overflow menu commands from a view. |
-| [`ToolbarItemPlacement.topBarPinnedTrailing`](https://developer.apple.com/documentation/swiftui/toolbaritemplacement/topbarpinnedtrailing) | 27.0 | — | Keep a trailing toolbar item visible when space is constrained. |
+| [`ToolbarItemPlacement.topBarPinnedTrailing`](https://developer.apple.com/documentation/swiftui/toolbaritemplacement/topbarpinnedtrailing) | 27.0 | — | Prefer keeping a trailing item visible; active search can still push it into overflow when space runs out. |
 | [`View.toolbarMinimizationBehavior(_:for:)`](https://developer.apple.com/documentation/swiftui/view/toolbarminimizationbehavior(_:for:)) | 27.0 | 27.0 | Minimize selected bars during scrolling. |
 | [`View.toolbarMinimizationSafeAreaAdjustment(_:for:)`](https://developer.apple.com/documentation/swiftui/view/toolbarminimizationsafeareaadjustment(_:for:)) | 27.0 | 27.0 | Choose whether safe areas follow minimizing bars. |
 | [`ToolbarContent.contentMarginsRemoved(_:)`](https://developer.apple.com/documentation/swiftui/toolbarcontent/contentmarginsremoved(_:)) | 27.0 | 27.0 | Remove default margins from a particular toolbar item. |

@@ -1,0 +1,37 @@
+{
+  "baseline_commit": "bc936f6",
+  "denominator": 158,
+  "counts": {
+    "absent": 78,
+    "partial_summary": 78,
+    "link_only": 2
+  },
+  "by_section": {
+    "Getting started": {
+      "absent": 2,
+      "partial_summary": 7
+    },
+    "Foundations": {
+      "partial_summary": 17,
+      "absent": 1
+    },
+    "Patterns": {
+      "absent": 11,
+      "partial_summary": 14
+    },
+    "Components": {
+      "partial_summary": 29,
+      "absent": 35
+    },
+    "Inputs": {
+      "absent": 8,
+      "link_only": 1,
+      "partial_summary": 4
+    },
+    "Technologies": {
+      "absent": 21,
+      "partial_summary": 7,
+      "link_only": 1
+    }
+  }
+}

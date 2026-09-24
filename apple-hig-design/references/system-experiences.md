@@ -13,6 +13,7 @@ This file routes to guidance for specific technologies. Do not add an API, capab
 | Sign-in | Familiar system control, appropriate placement in the account flow, denial/cancellation states | [Sign in with Apple](https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple) |
 | CarPlay | Verify the supported category and system templates; minimize distraction and keep actions simple | [CarPlay](https://developer.apple.com/design/human-interface-guidelines/carplay) |
 | Games | Consider input, focus, legibility, pausing, platform conventions, and accessibility; do not impose a productivity-app structure | [Designing for games](https://developer.apple.com/design/human-interface-guidelines/designing-for-games) |
+| Live viewing | Distinguish live/on-demand content and shorten the path to playback. Define channel-change feedback, guide browsing while watching, and contextual audio; recording/scheduling are optional separate flows | [Live-viewing apps](https://developer.apple.com/design/human-interface-guidelines/live-viewing-apps) |
 
 For watchOS Smart Stack widgets, use the system widget family and actual container size; do not invent one fixed canvas for every watch. For interactive controls, the verified [watchOS sizing table](foundations.md#layout-and-hit-areas) gives 44×44 pt default and 28×28 pt minimum, not an ideal target to shrink toward. Keep one useful status/action and test small watches, freshness, privacy, and the tap destination.
 

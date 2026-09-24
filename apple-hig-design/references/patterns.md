@@ -17,6 +17,7 @@ Do not mechanically add every state below to every screen. Choose the states use
 | Settings | Separate frequent actions from lasting preferences | Finding a setting, applying it, default/reset, device/account scope | [Settings](https://developer.apple.com/design/human-interface-guidelines/settings) |
 | Gesture or drag/drop | Offer a familiar shortcut with an accessible alternative | Discoverability, system-edge conflicts, keyboard/assistive path | [Gestures](https://developer.apple.com/design/human-interface-guidelines/gestures), [Drag and drop](https://developer.apple.com/design/human-interface-guidelines/drag-and-drop) |
 | Collaboration | Show who has access and what changed | Sharing scope, revocation, conflicts, offline behavior, private content | [Collaboration and sharing](https://developer.apple.com/design/human-interface-guidelines/collaboration-and-sharing) |
+| Documents | Use familiar system browsing and commands; prefer automatic preservation, respecting macOS autosave settings; consider Quick Look previews | Trace create/open → edit → save/recover → export/share; distinguish original and export. Check name, format, location, failed saves, and return to work | [File management](https://developer.apple.com/design/human-interface-guidelines/file-management) |
 
 Trace the actual flow: entry → action → result → return; then important branches: cancellation, error, retry, network loss, interruption, and recovery. Explain where context is stored and how the user understands the outcome.
 

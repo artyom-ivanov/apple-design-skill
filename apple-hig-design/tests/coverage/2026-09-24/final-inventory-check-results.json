@@ -1,0 +1,52 @@
+{
+  "json_topic_occurrences": 158,
+  "json_unique_topics": 158,
+  "missing_topics": [],
+  "extra_topics": [],
+  "before_actual": {
+    "absent": 78,
+    "partial_summary": 78,
+    "link_only": 2
+  },
+  "after_actual": {
+    "partial_summary": 83,
+    "source_on_demand": 75
+  },
+  "before_declared_match": true,
+  "after_declared_match": true,
+  "raw_sidebar_hash_match": true,
+  "new_summaries": [
+    {
+      "title": "Design principles",
+      "before": "absent",
+      "after": "partial_summary",
+      "reference": "design-and-code.md#apply-the-design-principles"
+    },
+    {
+      "title": "Designing for iPhone Duo",
+      "before": "absent",
+      "after": "partial_summary",
+      "reference": "iphone-duo.md"
+    },
+    {
+      "title": "Inclusion",
+      "before": "absent",
+      "after": "partial_summary",
+      "reference": "foundations.md#semantics-motion-and-localization"
+    },
+    {
+      "title": "File management",
+      "before": "absent",
+      "after": "partial_summary",
+      "reference": "patterns.md"
+    },
+    {
+      "title": "Live-viewing apps",
+      "before": "absent",
+      "after": "partial_summary",
+      "reference": "system-experiences.md"
+    }
+  ],
+  "local_routes_checked": 83,
+  "errors": []
+}

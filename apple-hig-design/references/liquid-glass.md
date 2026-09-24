@@ -23,7 +23,7 @@ Platform scope checked 2026-09-24. Core SwiftUI glass effects, containers, and b
 - `GlassEffectContainer(spacing:)`: coordinate neighboring effects; spacing influences when shapes merge during movement.
 - `glassEffectID(_:in:)` + `@Namespace`: identity for morphing surfaces. `glassEffectUnion(id:namespace:)`: combine related shapes. `glassEffectTransition(_:)`: choose their transition behavior.
 - `backgroundExtensionEffect()`: extend content beneath adjacent chrome; it is not a replacement for safe-area layout.
-- `scrollEdgeEffectStyle(_:for:)`: separation where content scrolls beneath controls. Native bars already handle scroll edges; avoid a second opaque strip that fights them.
+- `scrollEdgeEffectStyle(_:for:)`: separation where content scrolls beneath controls. Native bars handle their platform's edges; [Duo vertical bars](iphone-duo.md) have no default scroll-edge effect. Avoid a second opaque strip that fights system behavior.
 
 [Applying Liquid Glass](https://developer.apple.com/documentation/swiftui/applying-liquid-glass-to-custom-views) and [Adopting Liquid Glass](https://developer.apple.com/documentation/technologyoverviews/adopting-liquid-glass) explain grouping and why glass-on-glass layering should be avoided. [Color](https://developer.apple.com/design/human-interface-guidelines/color) guides restrained, meaningful tint. Design rationale: [WWDC25 — Meet Liquid Glass](https://developer.apple.com/videos/play/wwdc2025/219/).
 

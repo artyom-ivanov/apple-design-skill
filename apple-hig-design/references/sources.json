@@ -27,12 +27,75 @@
       "sha256": "494e363dfb82e86b3b1f39f793ba1ca1af2764c2e891aff6b6ddaafcee4e2b8b"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/action-button",
+      "title": "Action button",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/action-sheets",
+      "title": "Action sheets",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-rings",
+      "title": "Activity rings",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-views",
+      "title": "Activity views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/airplay",
+      "title": "AirPlay",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
       "title": "Alerts",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:29+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/alerts.md",
       "sha256": "1ac5a9671344a11f5e5af6fbcf8dead79230177fcdf82fcf450fefa53ac6c16d"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/always-on",
+      "title": "Always On",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-clips",
+      "title": "App Clips",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/app-icons",
@@ -51,12 +114,57 @@
       "sha256": "223391273a8b9d20a4be9388c9703f785cc38bc8373d7d86e96888efada0a897"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-in-app-purchase",
+      "title": "Apple In-App Purchase",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/apple-pay",
       "title": "Apple Pay",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:29+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/apple-pay.md",
       "sha256": "da24fb981b4a52a819a224d9d9227a6aa4664774cc850f4ec772eb7c5c964b9a"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/apple-pencil-and-scribble",
+      "title": "Apple Pencil and Scribble",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/augmented-reality",
+      "title": "Augmented reality",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/boxes",
+      "title": "Boxes",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/branding",
+      "title": "Branding",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/buttons",
@@ -67,12 +175,39 @@
       "sha256": "19df33866c61a6a611ed583f47184496638d9dd7f9f186cdb87e88d09ed0b016"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/camera-control",
+      "title": "Camera Control",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/carekit",
+      "title": "CareKit",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/carplay",
       "title": "CarPlay",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:29+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/carplay.md",
       "sha256": "9f788260df6772b8eab87809a4903eda9e7ccd4d78d9518ad79caede2fa6f049"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/charting-data",
+      "title": "Charting data",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/charts",
@@ -107,12 +242,48 @@
       "sha256": "c7e730c04739bb321a4fb166c3f37981576250c0fbcea7465899413cd0807f2b"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color-wells",
+      "title": "Color wells",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/column-views",
+      "title": "Column views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/combo-boxes",
+      "title": "Combo boxes",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/complications",
       "title": "Complications",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:30+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/complications.md",
       "sha256": "9843e065a77b9544fd75b962c92dc1afdd27040ee854a92526697b13d4d41125"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus",
+      "title": "Context menus",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/controls",
@@ -129,6 +300,14 @@
       "checked_at": "2026-09-23T12:05:30+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/dark-mode.md",
       "sha256": "8ea0eaf7931a210516f661797c5496e0cda9109c763f087ad82e44e257f60e72"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/design-principles",
+      "title": "Design principles",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:32:49+00:00",
+      "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/design-principles.md",
+      "sha256": "1d58f4ac8c033025225560a953feeb8b51c25d9369a92aa0c210b0550453e3e2"
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-games",
@@ -153,6 +332,14 @@
       "checked_at": "2026-09-23T12:05:30+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/designing-for-ipados.md",
       "sha256": "00594e638da7198ed6faead92ff2fe8a988c7fabdc3a70ef218300fb3e3ad15b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo",
+      "title": "Designing for iPhone Duo",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:32:42+00:00",
+      "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/designing-for-iphone-duo.md",
+      "sha256": "c3538604154b4ece76310f6f27dd4f50402922b3e66889fa14aa6d69f4f71962"
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/designing-for-macos",
@@ -187,6 +374,15 @@
       "sha256": "2cb6a74e6d726d6fa84ea8e4c531e8cc62aa91c3f1189dc8e472c9ff684eb5bb"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/digit-entry-views",
+      "title": "Digit entry views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/digital-crown",
       "title": "Digital Crown",
       "status": "verified_content",
@@ -195,12 +391,39 @@
       "sha256": "06bd700592467e6c72d1b3728610fabf5fd00ad19318faf20f0785269aa48938"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls",
+      "title": "Disclosure controls",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dock-menus",
+      "title": "Dock menus",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/drag-and-drop",
       "title": "Drag and drop",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:30+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/drag-and-drop.md",
       "sha256": "b1f402486b864568b1fda287d868968ad0bd6317a889b47b92d8ddd6eb619ed4"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/edit-menus",
+      "title": "Edit menus",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/entering-data",
@@ -227,12 +450,47 @@
       "sha256": "e7f88e172045a18218b38cfeadb8d2289ae65744bd279e0551517a56a3d9bafe"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/file-management",
+      "title": "File management",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:47+00:00",
+      "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/file-management.md",
+      "sha256": "cc04dcf3cfefce8693b3d7a0cbe174dd58bd54a0c78afe6a04033a5fdc4b5d63"
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/focus-and-selection",
       "title": "Focus and selection",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:31+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/focus-and-selection.md",
       "sha256": "00186364231f27ae3769e05a1af212f7e734038fd3534b7cf183161dc1d225d6"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-center",
+      "title": "Game Center",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/game-controls",
+      "title": "Game controls",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gauges",
+      "title": "Gauges",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/generative-ai",
@@ -251,12 +509,145 @@
       "sha256": "2cdf5ca0f119120027f61aae223ffb194e8718e91cb381ff118c63e9215b3f8a"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/going-full-screen",
+      "title": "Going full screen",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gyro-and-accelerometer",
+      "title": "Gyroscope and accelerometer",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/healthkit",
+      "title": "HealthKit",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/home-screen-quick-actions",
+      "title": "Home Screen quick actions",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/homekit",
+      "title": "HomeKit",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/icloud",
+      "title": "iCloud",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/icons",
+      "title": "Icons",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/id-verifier",
+      "title": "ID Verifier",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-views",
+      "title": "Image views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-wells",
+      "title": "Image wells",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/images",
       "title": "Images",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:31+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/images.md",
       "sha256": "2f32e26aca7c65394d2486408055235ac0c21518ac52361a443feee6edc13370"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/imessage-apps-and-stickers",
+      "title": "iMessage apps and stickers",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/immersive-experiences",
+      "title": "Immersive experiences",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:47+00:00",
+      "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/immersive-experiences.md",
+      "sha256": "a8c0e70a73e3b0cc3c3494cece852fa3008e8f9cce31de955fa37266ce631747"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/inclusion",
+      "title": "Inclusion",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:47+00:00",
+      "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/inclusion.md",
+      "sha256": "f43de2e7597c4bc02dcdb054e2ed820269a8e38314173267f98deafd46c7e460"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/keyboards",
+      "title": "Keyboards",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/labels",
+      "title": "Labels",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/launching",
@@ -291,12 +682,47 @@
       "sha256": "5b8d45763497adb4cc7c3a52aaefb4f7a235e2ac766c2dca279b5e7498d9d915"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-photos",
+      "title": "Live Photos",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-viewing-apps",
+      "title": "Live-viewing apps",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:47+00:00",
+      "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/live-viewing-apps.md",
+      "sha256": "c4dd91150d8462d6d540e86a383d2a9c9e04a6ab84fa28ee369fc9884da8994b"
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/loading",
       "title": "Loading",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:31+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/loading.md",
       "sha256": "ccef3bea902fc7bd999e758e3700a7f0b6501a6b3e313dafde9e30e2bf78fc02"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/lockups",
+      "title": "Lockups",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/mac-catalyst",
+      "title": "Mac Catalyst",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/machine-learning",
@@ -313,6 +739,24 @@
       "checked_at": "2026-09-23T12:05:31+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/managing-accounts.md",
       "sha256": "6b79a86ee31da2b5af5b42c8e304542523a4bfa3eebec17ec01956245b1d182c"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/managing-notifications",
+      "title": "Managing notifications",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/maps",
+      "title": "Maps",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/materials",
@@ -363,12 +807,39 @@
       "sha256": "597bb2519c478a7734eb4405c355e728e90580f0d415a65eaaa5706ff48bc2c6"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/nearby-interactions",
+      "title": "Nearby interactions",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/nfc",
+      "title": "NFC",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/notifications",
       "title": "Notifications",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:32+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/notifications.md",
       "sha256": "55664d944eace2ee919b09efc167047d5b834786704c8386865406564bb6775b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/offering-help",
+      "title": "Offering help",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/onboarding",
@@ -387,12 +858,66 @@
       "sha256": "78f48b073baf98127cb069c1e91019def5a86640621ed5498c41a19e920aa71f"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/outline-views",
+      "title": "Outline views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/page-controls",
+      "title": "Page controls",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/panels",
+      "title": "Panels",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/path-controls",
+      "title": "Path controls",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/photo-editing",
+      "title": "Photo editing",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/pickers",
       "title": "Pickers",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:06:53+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/pickers.md",
       "sha256": "320b922f141793fc7dbd2f8d18cacbb0af72f7938eb00843e1a640f923a5fbad"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "title": "Playing audio",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/playing-haptics",
@@ -403,12 +928,48 @@
       "sha256": "1de3faa50ffa80a6458cadf088cd6355c4da879077fa8754cf80b82baedd7f6d"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/playing-video",
+      "title": "Playing video",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pointing-devices",
+      "title": "Pointing devices",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons",
+      "title": "Pop-up buttons",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/popovers",
       "title": "Popovers",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:32+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/popovers.md",
       "sha256": "4a80307506df019fc01e278f8c1fc938aeff5684a0e69d9731be51975d77dbfd"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/printing",
+      "title": "Printing",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/privacy",
@@ -427,6 +988,33 @@
       "sha256": "752c0e76756edf3764ddeeb84d1963ad9dfd8dd8a2083877e0e04920723f9613"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons",
+      "title": "Pull-down buttons",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/rating-indicators",
+      "title": "Rating indicators",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/ratings-and-reviews",
+      "title": "Ratings and reviews",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/remotes",
       "title": "Remotes",
       "status": "verified_content",
@@ -435,12 +1023,30 @@
       "sha256": "1f0538c68342bd049e36a701906ac1ae78bb0631fec8296868d6af899f232fab"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/researchkit",
+      "title": "ResearchKit",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/right-to-left",
       "title": "Right to left",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:32+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/right-to-left.md",
       "sha256": "ec221a7e745ee5b62fb473731ae34721b307cd7598afab8693082c132cdd9017"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/scroll-views",
+      "title": "Scroll views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/search-fields",
@@ -483,6 +1089,24 @@
       "sha256": "7d2da6a1bd9d853b1fa5ed500cc6c655a2a0f86115f6979d8da9f0ac67796787"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/shareplay",
+      "title": "SharePlay",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/shazamkit",
+      "title": "ShazamKit",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/sheets",
       "title": "Sheets",
       "status": "verified_content",
@@ -523,6 +1147,15 @@
       "sha256": "4f88dc1e4cc7dcc31af5e262d8495809bf88211083ad50d8cbf04db6d79f7491"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/snippets",
+      "title": "Snippets",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/spatial-layout",
       "title": "Spatial layout",
       "status": "verified_content",
@@ -537,6 +1170,15 @@
       "checked_at": "2026-09-23T12:05:33+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/split-views.md",
       "sha256": "afb37f120bc9a1d274485a0c4b2196e0d8a61c64ce79955631334d4c60842905"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/status-bars",
+      "title": "Status bars",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/steppers",
@@ -555,12 +1197,48 @@
       "sha256": "41b005f8212ad61af779b203f0948e4191a85a6681b95a09d26b413d82bd13b4"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tab-views",
+      "title": "Tab views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tap-to-pay-on-iphone",
+      "title": "Tap to Pay on iPhone",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/text-fields",
       "title": "Text fields",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:06:53+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/text-fields.md",
       "sha256": "5464e0857dbdf8f1eae9b1ada032eb4eb500023e5693e46243c262b83cf43677"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-views",
+      "title": "Text views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar",
+      "title": "The menu bar",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/toggles",
@@ -571,12 +1249,30 @@
       "sha256": "c21edf67cea0c72700c2b9ab426462d5b77c18562b2ef780ec361bba23c19c66"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/token-fields",
+      "title": "Token fields",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/toolbars",
       "title": "Toolbars",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:34+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/toolbars.md",
       "sha256": "462343f9eaf9c462d1782ede3c85cd82830b5ebbcfe6b8e5a16829656c2bf45b"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/top-shelf",
+      "title": "Top Shelf",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
@@ -595,12 +1291,48 @@
       "sha256": "e5c853689f3983fcfda50f2881866240523ef493fd02e3cc4a2fe0c67821ed64"
     },
     {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards",
+      "title": "Virtual keyboards",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
       "url": "https://developer.apple.com/design/human-interface-guidelines/voiceover",
       "title": "VoiceOver",
       "status": "verified_content",
       "checked_at": "2026-09-23T12:05:34+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/voiceover.md",
       "sha256": "5d33afb052fd209855787e6f84f7b85901ebe55d2187dc1f4c8bf07a5341b735"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/wallet",
+      "title": "Wallet",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/watch-faces",
+      "title": "Watch faces",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/web-views",
+      "title": "Web views",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/widgets",
@@ -617,6 +1349,15 @@
       "checked_at": "2026-09-23T12:05:34+00:00",
       "retrieved_url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/windows.md",
       "sha256": "324395ba6099c131cd11233f8e2e05891d4628a21258a1a1a4e2060983c298da"
+    },
+    {
+      "url": "https://developer.apple.com/design/human-interface-guidelines/workouts",
+      "title": "Workouts",
+      "status": "navigation_only",
+      "checked_at": "2026-09-24T09:36:11.175423+00:00",
+      "navigation_url": "https://developer.apple.com/tutorials/data/index/design--human-interface-guidelines",
+      "navigation_sha256": "e39da05914674fe6050f19e7fb7fbeddfad017fb6b189657219a58a0c4b6b114",
+      "note": "Topic discovered in official sidebar; article content not verified by this record."
     },
     {
       "url": "https://developer.apple.com/design/human-interface-guidelines/writing",
@@ -659,6 +1400,14 @@
       "sha256": "113b3028c1e67f88cb83afc16c260fa354601614bd929a22eb78bff8453d9cf5"
     },
     {
+      "url": "https://developer.apple.com/documentation/bundleresources/information-property-list/uirequiresfullscreen",
+      "title": "UIRequiresFullScreen",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:43+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/bundleresources/information-property-list/uirequiresfullscreen.md",
+      "sha256": "107e2f746622b221c1e43526b5d093340082fdf40316e47307879a17540c5772"
+    },
+    {
       "url": "https://developer.apple.com/documentation/swiftui",
       "title": "SwiftUI",
       "status": "verified_content",
@@ -673,6 +1422,22 @@
       "checked_at": "2026-09-23T12:05:35+00:00",
       "retrieved_url": "https://developer.apple.com/documentation/swiftui/applying-liquid-glass-to-custom-views.md",
       "sha256": "ffeeae7395d3c53be0e73c95880c722a33b719243c2913e23546757a4bb99947"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/swiftui/arrangementview",
+      "title": "ArrangementView",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:01+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/arrangementview.md",
+      "sha256": "b25c8920807732afd8f8facb5f142e55bdb7d5339bcb967c757dcac434b00540"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/swiftui/cameracaptureaccessory",
+      "title": "CameraCaptureAccessory",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:02+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/cameracaptureaccessory.md",
+      "sha256": "bb0cf239e8fa7386ddce5824d6fe3810ae29849cbdb74d93e9624d121ad29dda"
     },
     {
       "url": "https://developer.apple.com/documentation/swiftui/environmentvalues/accessibilityreducemotion",
@@ -715,12 +1480,28 @@
       "sha256": "6fd0f8a498f59f90ed0551b62ce1bf356c1b150d617d4e657f590f273b69c4d3"
     },
     {
+      "url": "https://developer.apple.com/documentation/swiftui/environmentvalues/toolbarverticaledge",
+      "title": "toolbarVerticalEdge",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:43+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/environmentvalues/toolbarverticaledge.md",
+      "sha256": "a0e835ec4a7b835e20b87ad9ea892c6cc09cb890252ef6df4b71ae850d548b50"
+    },
+    {
       "url": "https://developer.apple.com/documentation/swiftui/font/custom(_:size:relativeto:)",
       "title": "custom(_:size:relativeTo:)",
       "status": "verified_content",
       "checked_at": "2026-09-23T14:38:31+00:00",
       "retrieved_url": "https://developer.apple.com/documentation/swiftui/font/custom(_:size:relativeto:).md",
       "sha256": "bd1194650aa40660dc773632eb2d77ebe0742bf18e913b033e22ceb30003c416"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/swiftui/geometryproxy/reservedregions(kind:options:layoutdirectionbehavior:)",
+      "title": "reservedRegions(kind:options:layoutDirectionBehavior:)",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:43+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/geometryproxy/reservedregions(kind:options:layoutdirectionbehavior:).md",
+      "sha256": "5b558206108f8ac70bc89bdf1553cedc8596aab69710fc8cd1e8b0775745a7ad"
     },
     {
       "url": "https://developer.apple.com/documentation/swiftui/glass/clear",
@@ -787,6 +1568,14 @@
       "sha256": "ee257195350535e1a2557cd5ec50184d15a23d6f9e49876db8d91cb468281e7b"
     },
     {
+      "url": "https://developer.apple.com/documentation/swiftui/reservedregion",
+      "title": "ReservedRegion",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:01+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/reservedregion.md",
+      "sha256": "fdb01d101df7161afbf5458817c9ea22e79e74b2106df97b961d3ea5f4e19b52"
+    },
+    {
       "url": "https://developer.apple.com/documentation/swiftui/scaledmetric",
       "title": "ScaledMetric",
       "status": "verified_content",
@@ -819,6 +1608,14 @@
       "sha256": "6d32a2724b29d716bb88108bd2eca83b7917358dd6b0871d8bec38e26ad55292"
     },
     {
+      "url": "https://developer.apple.com/documentation/swiftui/toolbarcontent/axisbehavior(_:)",
+      "title": "axisBehavior(_:)",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:43+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/toolbarcontent/axisbehavior(_:).md",
+      "sha256": "4dcadc167b4766fa1f04e63d0d28e35ea01bf950becfb77c420bfd000986b0aa"
+    },
+    {
       "url": "https://developer.apple.com/documentation/swiftui/toolbarcontent/contentmarginsremoved(_:)",
       "title": "contentMarginsRemoved(_:)",
       "status": "verified_content",
@@ -838,7 +1635,7 @@
       "url": "https://developer.apple.com/documentation/swiftui/toolbarcontent/visibilitypriority(_:)",
       "title": "visibilityPriority(_:)",
       "status": "verified_content",
-      "checked_at": "2026-09-23T14:38:30+00:00",
+      "checked_at": "2026-09-24T09:34:11+00:00",
       "retrieved_url": "https://developer.apple.com/documentation/swiftui/toolbarcontent/visibilitypriority(_:).md",
       "sha256": "8a155335d7b0a92ab8e2f18325978db07d9df3ee16a1512e522e6757442beb8a"
     },
@@ -846,9 +1643,17 @@
       "url": "https://developer.apple.com/documentation/swiftui/toolbaritemplacement/topbarpinnedtrailing",
       "title": "topBarPinnedTrailing",
       "status": "verified_content",
-      "checked_at": "2026-09-23T14:38:30+00:00",
+      "checked_at": "2026-09-24T09:33:02+00:00",
       "retrieved_url": "https://developer.apple.com/documentation/swiftui/toolbaritemplacement/topbarpinnedtrailing.md",
       "sha256": "ff6d2042f37ed15e2131bfef677b93ccfa1d46c634c677c43b310466bc9ef5c7"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/swiftui/toolbaroverflowmenu",
+      "title": "ToolbarOverflowMenu",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:34:11+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/toolbaroverflowmenu.md",
+      "sha256": "eb27b3fa4116a65c0afda518b1c6f5c3297900416d450d34f242c2506358c97c"
     },
     {
       "url": "https://developer.apple.com/documentation/swiftui/toolbaroverflowmenu/init(content:)",
@@ -947,6 +1752,14 @@
       "sha256": "f9163eeb7468f4244450b91749bdda2cc2240fcf17d90357e6152144b6458429"
     },
     {
+      "url": "https://developer.apple.com/documentation/swiftui/view/defaulttabbarplacement(_:)",
+      "title": "defaultTabBarPlacement(_:)",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:34:11+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/defaulttabbarplacement(_:).md",
+      "sha256": "a492764a8546dd8b2a5778dff4e7d6185b97758868a4ef95233fd220614efdb0"
+    },
+    {
       "url": "https://developer.apple.com/documentation/swiftui/view/glassbackgroundeffect(displaymode:)",
       "title": "glassBackgroundEffect(displayMode:)",
       "status": "verified_content",
@@ -1043,6 +1856,14 @@
       "sha256": "e538950b730908094260cc46b4ddf4395cede9deca2c219498348a5047eba610"
     },
     {
+      "url": "https://developer.apple.com/documentation/swiftui/view/presentationplacement(_:)",
+      "title": "presentationPlacement(_:)",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:43+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/presentationplacement(_:).md",
+      "sha256": "b503083e3de0da2838e20c4376b43b120108ca20a886bce3cb1fee5c8320ef9d"
+    },
+    {
       "url": "https://developer.apple.com/documentation/swiftui/view/safeareainset(edge:alignment:spacing:content:)",
       "title": "safeAreaInset(edge:alignment:spacing:content:)",
       "status": "verified_content",
@@ -1118,7 +1939,7 @@
       "url": "https://developer.apple.com/documentation/swiftui/view/toolbarminimizationbehavior(_:for:)",
       "title": "toolbarMinimizationBehavior(_:for:)",
       "status": "verified_content",
-      "checked_at": "2026-09-23T14:38:30+00:00",
+      "checked_at": "2026-09-24T09:34:11+00:00",
       "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/toolbarminimizationbehavior(_:for:).md",
       "sha256": "b6e50ef5079089e137fc4cd6bd7f16a59654052c0fe07fcbc54d711bde28e2d9"
     },
@@ -1137,6 +1958,22 @@
       "checked_at": "2026-09-23T14:38:30+00:00",
       "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/toolbaroverflowmenu(content:).md",
       "sha256": "1e4569b7ab20b1a2b8393b2a92425be159d62f98c85294aa080e8fa37f4d7249"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/swiftui/view/toolbarverticalbehavior(_:)",
+      "title": "toolbarVerticalBehavior(_:)",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:43+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/toolbarverticalbehavior(_:).md",
+      "sha256": "4c695ab68f8e0e0406dc63c04e8b11a8c492c7f2993d1b5b8577c64163b82951"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/swiftui/view/toolbarverticalcompressionbehavior(_:)",
+      "title": "toolbarVerticalCompressionBehavior(_:)",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:34:11+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/toolbarverticalcompressionbehavior(_:).md",
+      "sha256": "8c56257c9d8cf04fde951818cadc54c81c2d80542958aad3ab0016a9cf3867fb"
     },
     {
       "url": "https://developer.apple.com/documentation/swiftui/view/toolbarvisibility(_:for:)",
@@ -1163,6 +2000,14 @@
       "sha256": "4434dac16c6db91e5da31b1814cbfc4f5aa82d5f4bbf0767a4c1bd07f30a717f"
     },
     {
+      "url": "https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo",
+      "title": "Preparing your app for iPhone Duo",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:01+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo.md",
+      "sha256": "5834a2f74a868880833cff9be0983179ccd3cf8cf62da0ceec0d68fe0788f41c"
+    },
+    {
       "url": "https://developer.apple.com/documentation/uikit",
       "title": "UIKit",
       "status": "verified_content",
@@ -1171,12 +2016,44 @@
       "sha256": "32f8a2f6773f551e231c5853b4ed65fa2151415ca990c3703566a2d9e92ece12"
     },
     {
+      "url": "https://developer.apple.com/documentation/uikit/uiarrangementviewcontroller",
+      "title": "UIArrangementViewController",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:01+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/uikit/uiarrangementviewcontroller.md",
+      "sha256": "b0225f73b974ecb1c0e137d2fd965d7690c20cd6b2d656ca5c80b86b5a450db6"
+    },
+    {
       "url": "https://developer.apple.com/documentation/uikit/uifontmetrics/scaledfont(for:)",
       "title": "scaledFont(for:)",
       "status": "verified_content",
       "checked_at": "2026-09-23T14:40:31+00:00",
       "retrieved_url": "https://developer.apple.com/documentation/uikit/uifontmetrics/scaledfont(for:).md",
       "sha256": "bc2c2e7397ac5d23f17e35aa857ccdd5ba4cfb56441f9ab09984fef5c8d895ba"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/uikit/uiview/reservedregion",
+      "title": "UIView.ReservedRegion",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:01+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/uikit/uiview/reservedregion.md",
+      "sha256": "d860c3b6c299954efa5317988e1869ff2a79cd912cbebe83b30318dbaf3a073c"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/uikit/uiview/reservedregions(kind:options:)",
+      "title": "reservedRegions(kind:options:)",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:43+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/uikit/uiview/reservedregions(kind:options:).md",
+      "sha256": "661204cfa6df5e6cf27e48a65ce1ce6796ec5c9f06ccd7f5c79a7791b62fef09"
+    },
+    {
+      "url": "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes",
+      "title": "Xcode 27.1 Beta Release Notes",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:33:01+00:00",
+      "retrieved_url": "https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes.md",
+      "sha256": "39d5187c4c55fdfaa2f1726dbb3800195cf5e1668cad8f0ebf2a27f44ab4e342"
     },
     {
       "url": "https://developer.apple.com/documentation/xcuiautomation/xcuiapplication/performaccessibilityaudit(for:_:)",
@@ -1201,6 +2078,38 @@
       "checked_at": "2026-09-23T14:47:28+00:00",
       "retrieved_url": "https://developer.apple.com/news/releases/?id=09142026a",
       "sha256": "fc58628148f2096b543c5bd23674fd404acb7d0d940dd919d17ee2f667eeaf1f"
+    },
+    {
+      "url": "https://developer.apple.com/videos/play/tech-talks/111461/",
+      "title": "Prepare your app for iPhone Duo - Tech Talks - Videos - Apple Developer",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:36:11+00:00",
+      "retrieved_url": "https://developer.apple.com/videos/play/tech-talks/111461/",
+      "sha256": "3f0f0e5b442b14ca902f6d6ab70bc04aa09d6c81041e7d6ac9e985f22504389b"
+    },
+    {
+      "url": "https://developer.apple.com/videos/play/tech-talks/111462/",
+      "title": "Raise the bar with iPhone Duo - Tech Talks - Videos - Apple Developer",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:36:11+00:00",
+      "retrieved_url": "https://developer.apple.com/videos/play/tech-talks/111462/",
+      "sha256": "c784a657585c5152030466f8d469bcb75af528027c2493efd6b8159d914be902"
+    },
+    {
+      "url": "https://developer.apple.com/videos/play/tech-talks/111463/",
+      "title": "Strike a pose with adaptive layouts on iPhone Duo - Tech Talks - Videos - Apple Developer",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:36:11+00:00",
+      "retrieved_url": "https://developer.apple.com/videos/play/tech-talks/111463/",
+      "sha256": "4faac58182168e2b052c21c033c1d9f1296312fa81e3322c2382e326dfa52a28"
+    },
+    {
+      "url": "https://developer.apple.com/videos/play/tech-talks/111464/",
+      "title": "Leverage multiple displays and scenes on iPhone Duo - Tech Talks - Videos - Apple Developer",
+      "status": "verified_content",
+      "checked_at": "2026-09-24T09:36:11+00:00",
+      "retrieved_url": "https://developer.apple.com/videos/play/tech-talks/111464/",
+      "sha256": "c2b5fb024da8ed13d6a5dfc9595b2cc3124a8f5a94fc311d50ce99100d9a9b5f"
     },
     {
       "url": "https://developer.apple.com/videos/play/wwdc2025/219/",

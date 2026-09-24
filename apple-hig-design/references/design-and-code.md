@@ -1,5 +1,20 @@
 # Design, build, critique
 
+## Apply the design principles
+
+[Apple's eight principles](https://developer.apple.com/design/human-interface-guidelines/design-principles), checked 2026-09-24, guide trade-offs rather than a compliance score:
+
+| Principle | Decision it should change |
+|---|---|
+| Purpose | Prioritize the outcome people came for; give the product a reason to exist. |
+| Agency | Keep people informed and able to leave, reverse, and recover. |
+| Responsibility | Explain data use; minimize collection and prevent foreseeable misuse. |
+| Familiarity | Reuse recognizable concepts and consistent behavior, with clear feedback. |
+| Flexibility | Preserve context across sizes, inputs, accessibility needs, and platforms. |
+| Simplicity | Keep necessary capabilities discoverable; visual sparseness alone is insufficient. |
+| Craft | Prototype, inspect real use, refine details, and maintain quality after shipping. |
+| Delight | Choose an appropriate emotional tone; personality must serve the task. |
+
 ## Define the experience
 
 Reduce a vague brief to **audience → primary task → success → constraints**. Name the important assumption and continue; do not open with a long questionnaire. Map entry, destination, main action, back/cancel, and recovery before polishing an isolated screen.

@@ -71,6 +71,8 @@ Do not use low-emphasis roles for critical text just because they are system col
 
 ## Semantics, motion, and localization
 
+**Inclusion goes beyond accessibility.** Review assumptions in profile fields, examples, imagery, humor, and family/account models. Avoid requiring personal characteristics the task does not need; check whether intended audiences understand and recognize themselves in the experience. [Inclusion](https://developer.apple.com/design/human-interface-guidelines/inclusion).
+
 English casing map (checked 2026-09-24): [Buttons](https://developer.apple.com/design/human-interface-guidelines/buttons), [Alerts](https://developer.apple.com/design/human-interface-guidelines/alerts), [Writing](https://developer.apple.com/design/human-interface-guidelines/writing).
 
 | Text | Casing and punctuation | Example |

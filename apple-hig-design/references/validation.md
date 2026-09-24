@@ -8,6 +8,7 @@ Choose checks according to the change and its risk. Checking one screen does not
 |---|---|---|
 | Task and state | Primary path, cancel/back, relevant empty/loading/error/retry/offline | Clear actions, preserved data, recovery path |
 | Layout | Small/large available window; supported orientation; resize; keyboard | Key content accessible, no overlap or lost controls |
+| iPhone Duo | Outer/inner, open/close, partial fold, both inner orientations, Split View on either side, RTL, camera activation | State survives; reserved regions and vertical bars do not obscure content; actions remain reachable. Use the [Duo matrix](iphone-duo.md#verification) |
 | Text | Default and large supported accessibility sizes, Bold Text | Legibility, reflow, accessible important labels/actions |
 | Appearance | Light/Dark where applicable, Increase Contrast, Reduce Transparency | Meaning and controls remain distinguishable against the actual background |
 | Input | VoiceOver; keyboard/pointer/focus/remote/eyes-hands as appropriate | Correct name/role/value, order, activation, focus restoration |

@@ -483,7 +483,7 @@
     },
     {
       "path": "toolbaritemplacement/topbarpinnedtrailing",
-      "cue": "Keep a trailing toolbar item visible when space is constrained.",
+      "cue": "Prefer keeping a trailing item visible; active search can push it into overflow when space runs out.",
       "canonical_url": "https://developer.apple.com/documentation/swiftui/toolbaritemplacement/topbarpinnedtrailing",
       "retrieved_url": "https://developer.apple.com/documentation/swiftui/toolbaritemplacement/topbarpinnedtrailing.md",
       "retrieved_at": "2026-09-23T14:38:30+00:00",
@@ -1265,6 +1265,155 @@
       ],
       "verified_at": "2026-09-24",
       "verification": "Official source retrieved by fetch_apple_doc.py."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/swiftui/view/defaulttabbarplacement(_:)",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/defaulttabbarplacement(_:).md",
+      "retrieved_at": "2026-09-24T09:34:11+00:00",
+      "title": "defaultTabBarPlacement(_:)",
+      "sha256": "a492764a8546dd8b2a5778dff4e7d6185b97758868a4ef95233fd220614efdb0",
+      "declarations": [
+        "nonisolated func defaultTabBarPlacement(_ defaultPlacement: AdaptableTabBarPlacement) -> some View\n"
+      ],
+      "path": "view/defaulttabbarplacement(_:)",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.0.0 -",
+        "iPadOS: 27.0.0 -",
+        "macCatalyst: 27.0.0 -",
+        "macOS: 27.0.0 -",
+        "tvOS: 27.0.0 -",
+        "visionOS: 27.0.0 -",
+        "watchOS: 27.0.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/swiftui/toolbarcontent/axisbehavior(_:)",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/toolbarcontent/axisbehavior(_:).md",
+      "retrieved_at": "2026-09-24T09:33:43+00:00",
+      "title": "axisBehavior(_:)",
+      "sha256": "4dcadc167b4766fa1f04e63d0d28e35ea01bf950becfb77c420bfd000986b0aa",
+      "declarations": [
+        "nonisolated func axisBehavior(_ behavior: ToolbarItemAxisBehavior) -> some ToolbarContent\n"
+      ],
+      "path": "toolbarcontent/axisbehavior(_:)",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.1.0 -",
+        "iPadOS: 27.1.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/swiftui/environmentvalues/toolbarverticaledge",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/environmentvalues/toolbarverticaledge.md",
+      "retrieved_at": "2026-09-24T09:33:43+00:00",
+      "title": "toolbarVerticalEdge",
+      "sha256": "a0e835ec4a7b835e20b87ad9ea892c6cc09cb890252ef6df4b71ae850d548b50",
+      "declarations": [
+        "var toolbarVerticalEdge: HorizontalEdge? { get }\n"
+      ],
+      "path": "environmentvalues/toolbarverticaledge",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.1.0 -",
+        "iPadOS: 27.1.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/swiftui/view/toolbarverticalcompressionbehavior(_:)",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/view/toolbarverticalcompressionbehavior(_:).md",
+      "retrieved_at": "2026-09-24T09:34:11+00:00",
+      "title": "toolbarVerticalCompressionBehavior(_:)",
+      "sha256": "8c56257c9d8cf04fde951818cadc54c81c2d80542958aad3ab0016a9cf3867fb",
+      "declarations": [
+        "nonisolated func toolbarVerticalCompressionBehavior(_ behavior: ToolbarVerticalCompressionBehavior) -> some View\n"
+      ],
+      "path": "view/toolbarverticalcompressionbehavior(_:)",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.1.0 -",
+        "iPadOS: 27.1.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/swiftui/geometryproxy/reservedregions(kind:options:layoutdirectionbehavior:)",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/geometryproxy/reservedregions(kind:options:layoutdirectionbehavior:).md",
+      "retrieved_at": "2026-09-24T09:33:43+00:00",
+      "title": "reservedRegions(kind:options:layoutDirectionBehavior:)",
+      "sha256": "5b558206108f8ac70bc89bdf1553cedc8596aab69710fc8cd1e8b0775745a7ad",
+      "declarations": [
+        "func reservedRegions(kind: ReservedRegion.Kind, options: ReservedRegion.QueryOptions = [], layoutDirectionBehavior: LayoutDirectionBehavior = .mirrors) -> [ReservedRegion]\n"
+      ],
+      "path": "geometryproxy/reservedregions(kind:options:layoutdirectionbehavior:)",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.1.0 -",
+        "iPadOS: 27.1.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/swiftui/arrangementview",
+      "retrieved_url": "https://developer.apple.com/documentation/swiftui/arrangementview.md",
+      "retrieved_at": "2026-09-24T09:33:01+00:00",
+      "title": "ArrangementView",
+      "sha256": "b25c8920807732afd8f8facb5f142e55bdb7d5339bcb967c757dcac434b00540",
+      "declarations": [
+        "nonisolated struct ArrangementView<Primary, Secondary> where Primary : View, Secondary : View\n"
+      ],
+      "path": "arrangementview",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.1.0 -",
+        "iPadOS: 27.1.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/uikit/uiview/reservedregions(kind:options:)",
+      "retrieved_url": "https://developer.apple.com/documentation/uikit/uiview/reservedregions(kind:options:).md",
+      "retrieved_at": "2026-09-24T09:33:43+00:00",
+      "title": "reservedRegions(kind:options:)",
+      "sha256": "661204cfa6df5e6cf27e48a65ce1ce6796ec5c9f06ccd7f5c79a7791b62fef09",
+      "declarations": [
+        "@MainActor @preconcurrency func reservedRegions(kind: UIView.ReservedRegion.Kind, options: UIView.ReservedRegion.QueryOptions = []) -> [UIView.ReservedRegion]\n"
+      ],
+      "path": "uikit/uiview/reservedregions(kind:options:)",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.1.0 -",
+        "iPadOS: 27.1.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
+    },
+    {
+      "canonical_url": "https://developer.apple.com/documentation/uikit/uiarrangementviewcontroller",
+      "retrieved_url": "https://developer.apple.com/documentation/uikit/uiarrangementviewcontroller.md",
+      "retrieved_at": "2026-09-24T09:33:01+00:00",
+      "title": "UIArrangementViewController",
+      "sha256": "b0225f73b974ecb1c0e137d2fd965d7690c20cd6b2d656ca5c80b86b5a450db6",
+      "declarations": [
+        "@MainActor class UIArrangementViewController\n"
+      ],
+      "path": "uikit/uiarrangementviewcontroller",
+      "cue": "iPhone Duo; see iphone-duo.md for use and SDK requirements.",
+      "availability": [
+        "iOS: 27.1.0 -",
+        "iPadOS: 27.1.0 -"
+      ],
+      "verified_at": "2026-09-24",
+      "verification": "Official API documentation; not compiled with SDK 27.1."
     }
   ],
   "updated_at": "2026-09-24"
