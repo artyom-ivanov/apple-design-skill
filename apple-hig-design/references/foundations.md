@@ -67,7 +67,7 @@ Use roles and appearance variants instead of freezing system HEX values. Brand c
 | Links / placeholder | `link` / `placeholderText` | Native link/text-field styling |
 | Interactive accent | App tint / semantic action asset | `.tint(...)` |
 
-Do not use low-emphasis roles for critical text just because they are system colors. Compare actual composited foreground/background. Glass, photos, and gradients need multiple rendered states. The Accessibility contrast table uses 4.5:1 and 3:1 depending on text size/weight and discusses Increase Contrast; choose the applicable row before setting a threshold. Do not confuse Apple pt with CSS units. `contrast.py` measures opaque sRGB pairs only; 4.478 does not pass 4.5 after rounding.
+Do not use low-emphasis roles for critical text just because they are system colors. Compare actual composited foreground/background. Glass, photos, and gradients need multiple rendered states. The Accessibility contrast table uses 4.5:1 and 3:1 depending on text size/weight and discusses Increase Contrast; choose the applicable row before setting a threshold. Do not confuse Apple pt with CSS units. `contrast.swift` measures opaque sRGB pairs only; 4.478 does not pass 4.5 after rounding.
 
 ## Semantics, motion, and localization
 

@@ -42,10 +42,12 @@ Screenshots cannot prove hit regions, VoiceOver semantics, Dynamic Type behavior
 
 ## Contrast helper
 
-For two known opaque sRGB colors, run from this skill directory (Python 3.9+, no dependencies):
+For two known opaque sRGB colors, run from this skill directory (Swift toolchain, no package dependencies):
 
 ```sh
-python3 scripts/contrast.py '#777777' '#FFFFFF' --threshold 4.5
+swift scripts/contrast.swift '#777777' '#FFFFFF' --threshold 4.5
 ```
 
 Choose the threshold for the actual text/context. This checks one color pair, not translucent glass, photographs, or an entire screen. Compare the unrounded ratio.
+
+After changing the calculator, run `swift scripts/contrast.swift --self-test` to check known ratios and invalid colors.
