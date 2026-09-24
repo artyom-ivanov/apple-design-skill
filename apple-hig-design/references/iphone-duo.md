@@ -1,6 +1,6 @@
 # iPhone Duo: displays, folding, and resizable scenes
 
-Verified 2026-09-24. This is an iPhone adaptation, not an iPad interface selected by device name. Preserve the existing deployment target; gate new APIs. Full-screen edge-to-edge layout and automatic vertical bars require building with the **iOS 27.1 SDK**, available through **Xcode 27.1 beta** at this snapshot. Older builds still run with compatibility sizing. This snapshot was reviewed with Xcode 27.0 installed; new API compilation and Duo runtime checks were not run. [Preparation](https://developer.apple.com/videos/play/tech-talks/111461/), [release notes](https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes).
+Verified 2026-09-24. This is an iPhone adaptation, not an iPad interface selected by device name. Preserve the existing deployment target; gate new APIs. Full-screen edge-to-edge layout and automatic vertical bars require building with the **iOS 27.1 SDK**, available through **Xcode 27.1 beta** at this snapshot. Older builds still run with compatibility sizing. [Preparation](https://developer.apple.com/videos/play/tech-talks/111461/), [release notes](https://developer.apple.com/documentation/xcode-release-notes/xcode-27_1-release-notes).
 
 ## Layout and navigation
 
@@ -20,7 +20,7 @@ Support side-by-side apps and video/app stacking through scene geometry. Multipl
 
 ## Verified API starting points
 
-These declarations were checked in Apple documentation; full signatures and platform metadata are in [api-availability.json](api-availability.json). SDK 27.0 compilation is **not** evidence for 27.1 APIs.
+Follow each linked Apple declaration for the full signature and platform availability. SDK 27.0 compilation is **not** evidence for 27.1 APIs.
 
 | API | iOS minimum | Use |
 |---|---:|---|
@@ -35,4 +35,4 @@ UIKit: [`UIView.reservedRegions(kind:options:)`](https://developer.apple.com/doc
 
 ## Verification
 
-In Xcode 27.1 Device Hub, exercise closed portrait/landscape, open portrait/landscape, book/tabletop partial folds, and transitions during editing, selection, scrolling, and presentation. Check Split View on **both sides**, stacked video, keyboard/overflow, camera activation, RTL, large text, and Reduce Transparency. Verify state continuity, reachable actions, fold clearance, and correct scene/accessory availability. Record SDK/runtime, pose, geometry, action, and evidence. These checks are a plan; none were executed here. Beta simulator limitations include most app extensions and StandBy; consult the current release notes.
+In Xcode 27.1 Device Hub, exercise closed portrait/landscape, open portrait/landscape, book/tabletop partial folds, and transitions during editing, selection, scrolling, and presentation. Check Split View on **both sides**, stacked video, keyboard/overflow, camera activation, RTL, large text, and Reduce Transparency. Verify state continuity, reachable actions, fold clearance, and correct scene/accessory availability. Record SDK/runtime, pose, geometry, action, and evidence. Beta simulator limitations include most app extensions and StandBy; consult the current release notes.

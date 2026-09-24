@@ -1,55 +1,51 @@
 ---
 name: apple-hig-design
-description: Design, implement, and audit native Apple interfaces using Human Interface Guidelines. Use for iOS, iPadOS, macOS, watchOS, tvOS, and visionOS screens, flows, SwiftUI/UIKit components, Liquid Glass, accessibility, and design handoff. Accepts briefs, screenshots, design files, or code; not for unrelated web styling or backend-only Swift work.
-metadata:
-  version: "2.1.0"
+description: Design, implement, and review native Apple interfaces using Human Interface Guidelines. Use for Apple platform screens, flows, SwiftUI/UIKit/AppKit components, Liquid Glass, accessibility, and design handoff from briefs, screenshots, design files, or code. Not for unrelated web styling or backend-only Swift work.
 ---
 
 # Apple HIG Design
 
-Create distinctive, implementable Apple interfaces. Match the user's language; preserve product intent, brand, and deliberate choices.
+Create distinctive, implementable Apple interfaces. Match the user's language and preserve product intent, brand, and deliberate choices.
 
-## Work loop
+## Design and build
 
-1. **Understand.** Identify audience, task, success, platform, and constraints. Inspect existing components/tokens. Clarify only blocking decisions.
-2. **Choose a target.** Read the existing project's target and SDK; preserve its deployment target. For a new project, propose the previous released major as an explicit assumption, not an Apple rule. Snapshot: iOS/iPadOS 27 → default minimum **26** (2026-09-23). Use current conventions; gate newer APIs and refresh stale release information.
-3. **Design and build.** Choose the flow before styling. State a product-specific visual direction; create editable components/code with meaningful content and failure states. Preserve instances, tokens, and manual edits.
-4. **Critique and fix.** Inspect hierarchy, primary action, recovery, large text, and alternate input. Fix observed problems; compare with the requested intent and original design.
-5. **Deliver.** Provide the requested artifact or explanation. Summarize changes and executed checks; mark unavailable checks `not_run`. Keep reports proportional.
+- Identify the primary task, platform, and constraints. Inspect existing components and tokens; reuse them and preserve manual edits and component instances.
+- Keep the project's deployment target. If a new project needs a target, state a reasoned assumption; HIG does not prescribe a minimum OS. Check the specific API overload and platform, and gate newer features with a usable fallback.
+- Choose the flow before styling: entry, main action, navigation, cancellation, and recovery. Include only states the feature can encounter; preserve input after errors.
+- Choose a visual direction from the content: calm reading, dense triage, expressive browsing, or precise editing. Use realistic copy, deliberate hierarchy, and restrained accents. Avoid turning every screen into interchangeable rounded cards and gradients.
+- Prefer native navigation and controls. Use custom UI where the task or brand benefits. Adapt to actual window geometry, input method, and large text; do not stretch a phone layout onto every platform or cap text sizes to hide clipping.
+- Inspect the result when a render or runtime is available and fix concrete weaknesses. Deliver the requested code, editable design, or implementable specification; a raster concept is not a native design file. Summarize relevant checks and their limits.
 
 ## Read only what the task needs
 
 | Need | Reference |
 |---|---|
-| Native patterns, tabs/search, controls | [components.md](references/components.md) |
-| Other HIG topics; complete dated sidebar lookup | [hig-topics.md](references/hig-topics.md); an index, not full offline guidance |
-| API signatures and minimum OS; start here before API searches | [api-availability.md](references/api-availability.md) |
-| Glass styles, materials, SDK 26 → 27 migration | [liquid-glass.md](references/liquid-glass.md) |
-| Type scale, semantic colors, hit areas, accessibility | [foundations.md](references/foundations.md) |
-| Platform adaptation | Relevant section of [platforms.md](references/platforms.md) |
-| iPhone Duo: folding, dual displays, vertical bars | [iphone-duo.md](references/iphone-duo.md) |
-| Flow states, permissions, account/payment design | [patterns.md](references/patterns.md) |
-| Design principles, visual direction, editable design | [design-and-code.md](references/design-and-code.md) |
-| Evidence-based review | [audit.md](references/audit.md) |
-| Runtime/build checks | [validation.md](references/validation.md) |
+| Type, semantic colors, hit areas, accessibility | [foundations.md](references/foundations.md) |
+| Navigation, tabs/search, controls, presentation | [components.md](references/components.md) |
+| Flow states, permissions, accounts, purchases | [patterns.md](references/patterns.md) |
+| Platform and input adaptation | Relevant section of [platforms.md](references/platforms.md) |
+| Materials and Liquid Glass | [liquid-glass.md](references/liquid-glass.md) |
+| Folding and dual displays | [iphone-duo.md](references/iphone-duo.md) |
+| API overloads and minimum OS | Matching row of [api-availability.md](references/api-availability.md) |
 | Widgets, AI, icons, CarPlay | [system-experiences.md](references/system-experiences.md) |
-| Missing/conflicting/current sources | [sources.md](references/sources.md) |
+| Review and verification | [audit.md](references/audit.md) |
 
-## Evidence rules
+## Sources and evidence
 
-- Separate Apple guidance, API requirements, project policy, and UX judgment. HIG advice is not an App Review rejection rule.
-- Screenshots cannot prove hit regions, VoiceOver, Dynamic Type, or performance. Mark these `unverified`; distinguish pt/px and glyph/hit area.
-- Start with the API table; check existing `.meta.json` and matching Markdown before fetching. Look up missing overloads/platforms, conflicts, or newer behavior. Do not claim unexecuted builds/tests.
-- Findings need location, evidence, impact, fix, and source. Explain trade-offs; do not invent universal grids, radii, or prohibitions.
-- Use available tools; an audit alone does not authorize external edits/comments. Without design tools, deliver an implementable specification, not a claimed native design file.
+Use the relevant [HIG article](https://developer.apple.com/design/human-interface-guidelines/) for design guidance, Apple API documentation and the installed SDK for API requirements, and [Apple Design Resources](https://developer.apple.com/design/resources/) for platform templates. HIG advice, App Review requirements, project policy, and UX judgment are different bases for a recommendation; identify the one that applies. Do not invent universal grids, radii, or prohibitions.
 
-## Helpers
+Local references are dated starting points. Verify missing APIs, newer behavior, exact requirements, and conflicting guidance against the specific Apple page. Follow its platform exceptions and cite the canonical URL. Use existing retrieved material when suitable; do not crawl the entire HIG for one task. Offline, continue with stable guidance and disclose what could not be verified.
 
-Python 3.9+, standard library; run from this skill directory:
+If Apple pages show only a JavaScript placeholder, fetch HIG Markdown with an available browser/HTTP tool at `https://developer.apple.com/tutorials/data/design/human-interface-guidelines/<topic>.md`. API pages may offer `<documentation-url>.md` or `/tutorials/data/documentation/<path>.md`. Read the actual article; a successful HTTP response alone is not evidence.
+
+Screenshots cannot prove hit regions, VoiceOver semantics, Dynamic Type behavior, or performance. Distinguish points from pixels and glyph size from hit area. Report unverified properties separately from observed defects; never claim an unexecuted build or test.
+
+## Contrast helper
+
+For two known opaque sRGB colors, run from this skill directory (Python 3.9+, no dependencies):
 
 ```sh
-python3 scripts/fetch_apple_doc.py materials --output /tmp/hig-materials.md
 python3 scripts/contrast.py '#777777' '#FFFFFF' --threshold 4.5
 ```
 
-The fetcher saves official Markdown plus provenance. Contrast inputs must be known opaque sRGB colors; choose the threshold for the actual text/context. Maintenance and behavioral checks: [evals.md](references/evals.md).
+Choose the threshold for the actual text/context. This checks one color pair, not translucent glass, photographs, or an entire screen. Compare the unrounded ratio.

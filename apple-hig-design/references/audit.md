@@ -1,79 +1,32 @@
-# Audit: evidence, priority, and fixes
+# Review and verification
 
-## Establish the limits of observation
+Review the primary path before cosmetic details. Match each finding to the platform, component, state, and applicable source; explain exceptions and trade-offs. Merge findings with a shared cause and rank by user impact. A correct screen does not need invented findings.
 
-| Input | What it actually reveals | What it does not prove |
+## What the evidence supports
+
+| Input | Supports | Does not prove |
 |---|---|---|
-| Screenshot | Composition, visible text, overlap, the state of that specific frame | OS/SDK, point scale without metadata, hit regions, VoiceOver, animation, all appearances |
-| Figma/Sketch nodes + render | Design structure, styles/tokens, constraints, component instances, design dimensions | Runtime semantics, actual taps, performance, implementation fidelity |
-| Code | Selected APIs, bindings, branches, intended semantics | Actual rendering and focus order, environment values, a successful build |
-| Runtime tree / interaction | Semantics/interaction state in a particular run | Other screens and states, complete accessibility coverage |
-| Audit/test/trace | A specific check's result under known conditions | Complete HIG compliance or performance in other scenarios |
+| Screenshot | Visible composition, text, overlap in that frame | Point scale without metadata, hit regions, VoiceOver, performance |
+| Design nodes | Dimensions, constraints, tokens, instances | Runtime behavior or implementation fidelity |
+| Code | API choices, state handling, intended semantics | Successful build, actual rendering or focus order |
+| Runtime/test/trace | Observed behavior under recorded conditions | Other states or complete accessibility/HIG compliance |
 
-Do not increase trust solely because the input is JSON: it may be an unverified specification. Correlate design nodes, code locations, and runtime elements through identifiers/content/actions; flag uncertain matches.
+Measure geometry in known units. For contrast, use actual composited colors; glass and photos need multiple rendered states. A small glyph is not necessarily a small hit region, an icon-only screenshot does not prove a missing accessibility label, and multiple blur layers do not prove poor performance.
 
-## Practical review
+## Report
 
-1. Record platform/target, scenario, input artifacts, states, units, and source dates. Describe a screenshot-only review as visual analysis.
-2. Trace the primary action and navigation. Then check layout/type/color, states, input, and accessibility using the relevant references.
-3. Support numeric findings with measurements. Use the calculator for known composited sRGB colors, and nodes or runtime bounds with known units for geometry. Do not treat SwiftUI regex checks as a definitive HIG linter.
-4. Match each rule to the platform, component, version, and exceptions. Explain conflicting sources; do not select the strictest threshold just to produce more findings.
-5. Merge duplicate findings with a common cause. Rank by impact on the task, and give a concrete fix and verification method. There is no need to find an error on every screen.
+State scope, then consequential findings: **location — observed issue — user impact — concrete fix — basis/source — verification**. Distinguish confirmed defects from risks and optional improvements. Keep unsupported properties in a short unverified list with the evidence needed to resolve them. Use structured output only when requested; do not invent a compliance percentage.
 
-## Two independent scales
+## Verify the change
 
-**Basis:** `apple_guidance`, `api_requirement`, `project_policy`, `ux_judgment`.
+Choose checks relevant to the change, using existing project tooling:
 
-**Severity:**
+- Exercise the primary action, back/cancel, and relevant error/retry paths; confirm input and context survive.
+- Check narrow/resized windows, keyboard overlap, large accessibility text, and long or RTL translations when layout changes.
+- Check supported appearances, Increase Contrast, Reduce Transparency, and Reduce Motion when styling or motion changes.
+- Inspect accessible names, roles, values, focus order, and activation with the platform's input methods. Test interactions, not just the accessibility tree.
+- Build changed code against the actual target. Measure performance in runtime traces when it is in question.
 
-- `error` — an observed defect (such as a primary CTA made inaccessible by overlap) or a confirmed violation of an applicable requirement/explicit policy.
-- `warning` — a supported risk or departure from guidance with likely user impact.
-- `review` — a decision that depends on context, audience, and trade-offs.
-- `info` — an optional improvement or alternative implementation.
+If an existing XCTest UI target supports it, `try app.performAccessibilityAudit()` provides additional checks after navigation and a deterministic readiness check. It throws; it does not return an issue array. Verify [availability and destination support](https://developer.apple.com/documentation/xcuiautomation/xcuiapplication/performaccessibilityaudit(for:_:)). Do not suppress all issues or treat one screen's audit as complete VoiceOver coverage.
 
-**Evidence status:** `observed`, `measured`, `inferred`, `unverified`. **Confidence:** `high`, `medium`, `low`, with a brief explanation. Do not assign an uncalibrated finding spurious precision such as `0.99`.
-
-Keep `unverified` items in the unverified section, not among proven errors. A CI blocker requires a reproducible defect or an explicit, testable project contract; severity and measurement alone do not create a blocking policy.
-
-## Short report
-
-State the review scope, then present consequential findings. For each:
-
-> **[severity] Location — issue.** What was observed and under which conditions; how it interferes with the task. Fix. Basis + direct source link. Confidence and next test.
-
-End with genuinely unverified properties and the evidence needed. Do not assign an overall HIG compliance percentage without a defined set of checks and denominator.
-
-## Structured report for handoff/QA
-
-Use JSON with `context`, `findings`, `unverified`, and `validation`. Include platform, minimum_os, sdk (or null), inputs, inspected_states, and source_checked_at in `context`. Give each finding a stable local `rule_id` (for example, `layout.action-obscured`; this is not an Apple identifier).
-
-Example with **hypothetical data**, not the result of testing an actual app:
-
-```json
-{
-  "id": "F-001",
-  "rule_id": "input.hit-region-project-policy",
-  "basis": "project_policy",
-  "severity": "error",
-  "evidence_status": "measured",
-  "confidence": "high",
-  "location": {"artifact": "runtime-measurement.json", "element": "backButton"},
-  "evidence": {"width": 32, "height": 32, "unit": "pt", "state": "detail/default"},
-  "expected": "Project policy: interactive hit regions at least 44 × 44 pt",
-  "impact": "Small effective area makes returning harder",
-  "fix": "Expand hit region without enlarging the glyph; check adjacent targets",
-  "source": {"kind": "project_policy", "location": "design-system.md#targets"},
-  "verify": "Measure again and exercise touch and assistive activation"
-}
-```
-
-Sources/locations in a real report must exist; null/unknown is better than an invented file. For Apple-based findings, include the canonical URL, section, and actual verification date in the source. Create output files when the task needs them; a short question does not require `audit.json`.
-
-## Common traps
-
-- Small glyph → establish the hit region first; do not automatically enlarge the icon.
-- Icon-only screenshot → label is `unverified`, not “VoiceOver is missing.”
-- Brand color → check specific states rather than banning HEX values.
-- Blur layers → potential performance risk; an `error` needs runtime evidence.
-- Truncated line → assess importance and access to full content; not all truncation is a defect.
-- Attractive native screen → still check the primary path and potential data loss; aesthetics do not establish usability.
+Record the conditions and results of executed checks. When runtime or tools are unavailable, give a specific manual check and mark it not run. Do not add a test framework or an exhaustive device matrix for an ordinary design review.

@@ -1,8 +1,8 @@
 # API availability: Apple platform implementation lookup
 
-70 official Apple symbol documents: 60 verified **2026-09-23**, two visionOS alternatives and eight [Duo APIs](iphone-duo.md#verified-api-starting-points) checked **2026-09-24**. SDK spot-check of the original set: **Xcode 27.0 (27A266a)**; Duo 27.1 APIs have documentation evidence only. Versions apply to the **listed overload**. “—” means support is not listed; do not infer it. Full signatures, platform-specific availability, URLs, dates, and hashes: [api-availability.json](api-availability.json). Read only the matching entry when needed.
+Reference snapshot: **2026-09-23–24**. Versions apply to the **listed overload**. “—” means support is not listed; do not infer it. Follow the linked Apple declaration for the full signature, other platforms, and current availability. The [Duo reference](iphone-duo.md#verified-api-starting-points) covers folding-specific APIs separately.
 
-Existing project: retain its target. New iOS/iPadOS project with no target: propose **26**, the previous released major, as a skill default. [iOS 27 shipped September 14, 2026](https://developer.apple.com/news/releases/?id=09142026a). Refresh this dated assumption for a later release; use the previous shipped release, not blind arithmetic across Apple's version-number changes.
+Keep the project's deployment target. For a new project, choose a target from audience and compatibility needs and state the assumption.
 
 Gate newer APIs with `if #available` and a usable fallback. A modifier's availability does not establish every enum case's support or behavior in every context.
 
@@ -94,7 +94,7 @@ Gate newer APIs with `if #available` and a usable fallback. A modifier's availab
 | [`View.glassBackgroundEffect(displayMode:)`](https://developer.apple.com/documentation/swiftui/view/glassbackgroundeffect(displaymode:)) | 1.0 | Spatial glass background; use instead of unsupported `glassEffect`. |
 | [`View.ornament(visibility:attachmentAnchor:contentAlignment:ornament:)`](https://developer.apple.com/documentation/swiftui/view/ornament(visibility:attachmentanchor:contentalignment:ornament:)) | 1.0 | Controls attached to a window, such as an ornament anchored to `.scene(.bottom)`. |
 
-Glass background source reused from a hash-verified session cache; ornament source retrieved 2026-09-24. These APIs supply distinct spatial surfaces and placement, not drop-in equivalents for every Liquid Glass behavior.
+These APIs supply distinct spatial surfaces and placement, not drop-in equivalents for every Liquid Glass behavior.
 
 ## Traps worth remembering
 
